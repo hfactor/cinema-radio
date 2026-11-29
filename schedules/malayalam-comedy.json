@@ -1,108 +1,96 @@
 {
   "band": "malayalam-comedy",
-  "generated": "2026-11-28T08:55:21+05:30",
+  "generated": "2026-11-29T07:55:07+05:30",
   "slots": [
     {
-      "youtube": "eSIn0GOQRds",
-      "title": "Aramana Veedum Anjoorekkarum",
-      "start": "2026-11-28T03:00:00+05:30",
-      "end": "2026-11-28T04:53:45+05:30",
+      "youtube": "Mg_C3ZvOyro",
+      "title": "Achan Raajaavu Appan Jethaavu",
+      "start": "2026-11-29T03:00:00+05:30",
+      "end": "2026-11-29T05:06:51+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 6825
+          "to": 7611
         }
       ]
     },
     {
-      "youtube": "mo4XpjEx__s",
-      "title": "Kilukkam",
-      "start": "2026-11-28T04:53:45+05:30",
-      "end": "2026-11-28T07:27:08+05:30",
+      "youtube": "GPMnBx9ZkYI",
+      "title": "Meleparambil Aanveedu",
+      "start": "2026-11-29T05:06:51+05:30",
+      "end": "2026-11-29T07:32:13+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9203
+          "to": 8722
         }
       ]
     },
     {
-      "youtube": "asffbk9CSI8",
-      "title": "Thanneer Mathan Dinangal",
-      "start": "2026-11-28T07:27:08+05:30",
-      "end": "2026-11-28T09:42:53+05:30",
+      "youtube": "TvTCsJhsIHU",
+      "title": "Mazhavilkavadi",
+      "start": "2026-11-29T07:32:13+05:30",
+      "end": "2026-11-29T09:38:52+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8145
+          "to": 7599
         }
       ]
     },
     {
-      "youtube": "hOADuqY6iok",
-      "title": "Minnaminuginum Minnukettu",
-      "start": "2026-11-28T09:42:53+05:30",
-      "end": "2026-11-28T12:07:16+05:30",
+      "youtube": "CVkZSKEl7O4",
+      "title": "Uppukandam Brothers",
+      "start": "2026-11-29T09:38:52+05:30",
+      "end": "2026-11-29T11:49:33+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8663
+          "to": 7841
         }
       ]
     },
     {
-      "youtube": "CQKfDo9JOF4",
-      "title": "Vadakkunokkiyantram",
-      "start": "2026-11-28T12:07:16+05:30",
-      "end": "2026-11-28T14:10:13+05:30",
+      "youtube": "GtgJJotwcRQ",
+      "title": "Summer in Bethlehem",
+      "start": "2026-11-29T11:49:33+05:30",
+      "end": "2026-11-29T14:24:20+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 7377
+          "to": 9287
         }
       ]
     },
     {
-      "youtube": "MFHwp26QNr0",
-      "title": "Mookkilla Raajyathu",
-      "start": "2026-11-28T14:10:13+05:30",
-      "end": "2026-11-28T16:22:30+05:30",
+      "youtube": "zS5MDOwDQ9A",
+      "title": "Veendum Chila Veettukaryangal",
+      "start": "2026-11-29T14:24:20+05:30",
+      "end": "2026-11-29T17:03:02+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 7937
+          "to": 9522
         }
       ]
     },
     {
-      "youtube": "m1zbbDOkkFU",
-      "title": "Pidakkozhi Koovunna Noottandu",
-      "start": "2026-11-28T16:22:30+05:30",
-      "end": "2026-11-28T18:43:27+05:30",
+      "youtube": "QlwKwes1qIs",
+      "title": "Mithunam",
+      "start": "2026-11-29T17:03:02+05:30",
+      "end": "2026-11-29T19:27:45+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8457
-        }
-      ]
-    },
-    {
-      "youtube": "N-_uc9HoouY",
-      "title": "Pattanapravesham",
-      "start": "2026-11-28T18:43:27+05:30",
-      "end": "2026-11-28T21:03:13+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8386
+          "to": 8683
         }
       ]
     },
     {
       "youtube": "7rkNmfIZ3RQ",
       "title": "Kalyanji Anandji",
-      "start": "2026-11-28T21:03:13+05:30",
-      "end": "2026-11-28T23:01:07+05:30",
+      "start": "2026-11-29T19:27:45+05:30",
+      "end": "2026-11-29T21:25:39+05:30",
       "segments": [
         {
           "from": 0,
@@ -111,26 +99,38 @@
       ]
     },
     {
-      "youtube": "17OU--IU3XY",
-      "title": "Mattuppetti Machan",
-      "start": "2026-11-28T23:01:07+05:30",
-      "end": "2026-11-29T01:15:56+05:30",
+      "youtube": "mo4XpjEx__s",
+      "title": "Kilukkam",
+      "start": "2026-11-29T21:25:39+05:30",
+      "end": "2026-11-29T23:59:02+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8089
+          "to": 9203
         }
       ]
     },
     {
-      "youtube": "yjaFvFuQ-QM",
-      "title": "Premam",
-      "start": "2026-11-29T01:15:56+05:30",
-      "end": "2026-11-29T03:51:50+05:30",
+      "youtube": "yXnh6yb0oz4",
+      "title": "Ponmuttayidunna Tharavu",
+      "start": "2026-11-29T23:59:02+05:30",
+      "end": "2026-11-30T02:02:36+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9354
+          "to": 7414
+        }
+      ]
+    },
+    {
+      "youtube": "IoTeFxml2Bo",
+      "title": "Oru Maravathoor Kanavu",
+      "start": "2026-11-30T02:02:36+05:30",
+      "end": "2026-11-30T04:14:08+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7892
         }
       ]
     }
