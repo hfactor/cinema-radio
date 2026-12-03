@@ -1,84 +1,12 @@
 {
   "band": "malayalam-mass",
-  "generated": "2026-12-02T22:25:35+05:30",
+  "generated": "2026-12-04T02:34:36+05:30",
   "slots": [
-    {
-      "youtube": "KmRVJ8ZFew0",
-      "title": "Vazhunnor",
-      "start": "2026-12-02T03:00:00+05:30",
-      "end": "2026-12-02T05:35:09+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 9309
-        }
-      ]
-    },
-    {
-      "youtube": "qTAiwIPvYSA",
-      "title": "Iyobinte Pusthakam",
-      "start": "2026-12-02T05:35:09+05:30",
-      "end": "2026-12-02T08:11:47+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 9398
-        }
-      ]
-    },
-    {
-      "youtube": "zI8sWVDlZMI",
-      "title": "Simhasanam",
-      "start": "2026-12-02T08:11:47+05:30",
-      "end": "2026-12-02T10:40:07+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8900
-        }
-      ]
-    },
-    {
-      "youtube": "sX-mOuh6FY0",
-      "title": "Pingami",
-      "start": "2026-12-02T10:40:07+05:30",
-      "end": "2026-12-02T12:58:52+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8325
-        }
-      ]
-    },
-    {
-      "youtube": "aUgN8AZQoPo",
-      "title": "Ramji Rao Speaking",
-      "start": "2026-12-02T12:58:52+05:30",
-      "end": "2026-12-02T15:19:34+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8442
-        }
-      ]
-    },
-    {
-      "youtube": "cxW9_c15JHg",
-      "title": "Sathyameva Jayathe",
-      "start": "2026-12-02T15:19:34+05:30",
-      "end": "2026-12-02T18:08:31+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10137
-        }
-      ]
-    },
     {
       "youtube": "WBzhUsblFNA",
       "title": "Lelam",
-      "start": "2026-12-02T18:08:31+05:30",
-      "end": "2026-12-02T21:05:23+05:30",
+      "start": "2026-12-04T03:00:00+05:30",
+      "end": "2026-12-04T05:56:52+05:30",
       "segments": [
         {
           "from": 0,
@@ -87,38 +15,98 @@
       ]
     },
     {
-      "youtube": "Wf9JIaHlU7w",
-      "title": "Jana Gana Mana",
-      "start": "2026-12-02T21:05:23+05:30",
-      "end": "2026-12-02T23:34:01+05:30",
+      "youtube": "Q4BPekFLj1c",
+      "title": "Rakshasa Rajavu",
+      "start": "2026-12-04T05:56:52+05:30",
+      "end": "2026-12-04T08:40:51+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8918
+          "to": 9839
+        }
+      ]
+    },
+    {
+      "youtube": "KmRVJ8ZFew0",
+      "title": "Vazhunnor",
+      "start": "2026-12-04T08:40:51+05:30",
+      "end": "2026-12-04T11:16:00+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9309
+        }
+      ]
+    },
+    {
+      "youtube": "9znDKVinNFM",
+      "title": "Pathram",
+      "start": "2026-12-04T11:16:00+05:30",
+      "end": "2026-12-04T14:13:42+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10662
+        }
+      ]
+    },
+    {
+      "youtube": "aUgN8AZQoPo",
+      "title": "Ramji Rao Speaking",
+      "start": "2026-12-04T14:13:42+05:30",
+      "end": "2026-12-04T16:34:24+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8442
+        }
+      ]
+    },
+    {
+      "youtube": "E45xT6pWM2M",
+      "title": "Adhwaytham",
+      "start": "2026-12-04T16:34:24+05:30",
+      "end": "2026-12-04T19:27:18+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10374
+        }
+      ]
+    },
+    {
+      "youtube": "1sEWgYDJjPw",
+      "title": "Olympian Anthony Adam",
+      "start": "2026-12-04T19:27:18+05:30",
+      "end": "2026-12-04T22:00:20+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9182
+        }
+      ]
+    },
+    {
+      "youtube": "AzwfbCCouLE",
+      "title": "Onnaman",
+      "start": "2026-12-04T22:00:20+05:30",
+      "end": "2026-12-05T24:48:21+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10081
         }
       ]
     },
     {
       "youtube": "I5eQkEBVoYo",
       "title": "Praja",
-      "start": "2026-12-02T23:34:01+05:30",
-      "end": "2026-12-03T02:31:05+05:30",
+      "start": "2026-12-05T24:48:21+05:30",
+      "end": "2026-12-05T03:45:25+05:30",
       "segments": [
         {
           "from": 0,
           "to": 10624
-        }
-      ]
-    },
-    {
-      "youtube": "-FPFH5WwMhU",
-      "title": "Aaraam Thampuran",
-      "start": "2026-12-03T02:31:05+05:30",
-      "end": "2026-12-03T05:25:44+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10479
         }
       ]
     }
