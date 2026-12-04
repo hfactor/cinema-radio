@@ -1,24 +1,36 @@
 {
   "band": "malayalam-mass",
-  "generated": "2026-12-04T02:34:36+05:30",
+  "generated": "2026-12-04T16:14:00+05:30",
   "slots": [
     {
-      "youtube": "WBzhUsblFNA",
-      "title": "Lelam",
+      "youtube": "Z3g5qGQK7eI",
+      "title": "Narasimham",
       "start": "2026-12-04T03:00:00+05:30",
-      "end": "2026-12-04T05:56:52+05:30",
+      "end": "2026-12-04T05:54:52+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10612
+          "to": 10492
+        }
+      ]
+    },
+    {
+      "youtube": "cxW9_c15JHg",
+      "title": "Sathyameva Jayathe",
+      "start": "2026-12-04T05:54:52+05:30",
+      "end": "2026-12-04T08:43:49+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10137
         }
       ]
     },
     {
       "youtube": "Q4BPekFLj1c",
       "title": "Rakshasa Rajavu",
-      "start": "2026-12-04T05:56:52+05:30",
-      "end": "2026-12-04T08:40:51+05:30",
+      "start": "2026-12-04T08:43:49+05:30",
+      "end": "2026-12-04T11:27:48+05:30",
       "segments": [
         {
           "from": 0,
@@ -27,70 +39,34 @@
       ]
     },
     {
-      "youtube": "KmRVJ8ZFew0",
-      "title": "Vazhunnor",
-      "start": "2026-12-04T08:40:51+05:30",
-      "end": "2026-12-04T11:16:00+05:30",
+      "youtube": "BN3adoH7XSY",
+      "title": "Lokanathan IAS",
+      "start": "2026-12-04T11:27:48+05:30",
+      "end": "2026-12-04T13:10:04+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9309
+          "to": 6136
         }
       ]
     },
     {
-      "youtube": "9znDKVinNFM",
-      "title": "Pathram",
-      "start": "2026-12-04T11:16:00+05:30",
-      "end": "2026-12-04T14:13:42+05:30",
+      "youtube": "1CElrdKfAns",
+      "title": "Pattalam",
+      "start": "2026-12-04T13:10:04+05:30",
+      "end": "2026-12-04T15:45:30+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10662
-        }
-      ]
-    },
-    {
-      "youtube": "aUgN8AZQoPo",
-      "title": "Ramji Rao Speaking",
-      "start": "2026-12-04T14:13:42+05:30",
-      "end": "2026-12-04T16:34:24+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8442
-        }
-      ]
-    },
-    {
-      "youtube": "E45xT6pWM2M",
-      "title": "Adhwaytham",
-      "start": "2026-12-04T16:34:24+05:30",
-      "end": "2026-12-04T19:27:18+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10374
-        }
-      ]
-    },
-    {
-      "youtube": "1sEWgYDJjPw",
-      "title": "Olympian Anthony Adam",
-      "start": "2026-12-04T19:27:18+05:30",
-      "end": "2026-12-04T22:00:20+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 9182
+          "to": 9326
         }
       ]
     },
     {
       "youtube": "AzwfbCCouLE",
       "title": "Onnaman",
-      "start": "2026-12-04T22:00:20+05:30",
-      "end": "2026-12-05T24:48:21+05:30",
+      "start": "2026-12-04T15:45:30+05:30",
+      "end": "2026-12-04T18:33:31+05:30",
       "segments": [
         {
           "from": 0,
@@ -99,14 +75,50 @@
       ]
     },
     {
-      "youtube": "I5eQkEBVoYo",
-      "title": "Praja",
-      "start": "2026-12-05T24:48:21+05:30",
-      "end": "2026-12-05T03:45:25+05:30",
+      "youtube": "2qKelKBAdlo",
+      "title": "Dubai",
+      "start": "2026-12-04T18:33:31+05:30",
+      "end": "2026-12-04T21:24:25+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10624
+          "to": 10254
+        }
+      ]
+    },
+    {
+      "youtube": "aUgN8AZQoPo",
+      "title": "Ramji Rao Speaking",
+      "start": "2026-12-04T21:24:25+05:30",
+      "end": "2026-12-04T23:45:07+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8442
+        }
+      ]
+    },
+    {
+      "youtube": "dJmHzy4sqn0",
+      "title": "Sthalathe Pradhana Payyans",
+      "start": "2026-12-04T23:45:07+05:30",
+      "end": "2026-12-05T02:13:56+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8929
+        }
+      ]
+    },
+    {
+      "youtube": "vD0GHOyZers",
+      "title": "Big B",
+      "start": "2026-12-05T02:13:56+05:30",
+      "end": "2026-12-05T04:24:16+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7820
         }
       ]
     }
