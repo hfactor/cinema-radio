@@ -1,72 +1,24 @@
 {
   "band": "malayalam-comedy",
-  "generated": "2026-12-06T08:02:15+05:30",
+  "generated": "2026-12-07T08:14:54+05:30",
   "slots": [
     {
-      "youtube": "OifxZ3Xg258",
-      "title": "Oru Marubhoomikkadha",
-      "start": "2026-12-06T03:00:00+05:30",
-      "end": "2026-12-06T05:45:49+05:30",
+      "youtube": "IUcwLkSaHuo",
+      "title": "CID Unnikrishnan B.A. B.Ed.",
+      "start": "2026-12-07T03:00:00+05:30",
+      "end": "2026-12-07T05:25:34+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9949
-        }
-      ]
-    },
-    {
-      "youtube": "iAb1SgB1hwg",
-      "title": "Sandesham",
-      "start": "2026-12-06T05:45:49+05:30",
-      "end": "2026-12-06T08:01:00+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8111
-        }
-      ]
-    },
-    {
-      "youtube": "ocISEYOb9KY",
-      "title": "Megham",
-      "start": "2026-12-06T08:01:00+05:30",
-      "end": "2026-12-06T10:25:23+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8663
-        }
-      ]
-    },
-    {
-      "youtube": "7rkNmfIZ3RQ",
-      "title": "Kalyanji Anandji",
-      "start": "2026-12-06T10:25:23+05:30",
-      "end": "2026-12-06T12:23:17+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7074
-        }
-      ]
-    },
-    {
-      "youtube": "17OU--IU3XY",
-      "title": "Mattuppetti Machan",
-      "start": "2026-12-06T12:23:17+05:30",
-      "end": "2026-12-06T14:38:06+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8089
+          "to": 8734
         }
       ]
     },
     {
       "youtube": "isacm3_fbmA",
       "title": "Sakshal Sreeman Chathunni",
-      "start": "2026-12-06T14:38:06+05:30",
-      "end": "2026-12-06T16:46:51+05:30",
+      "start": "2026-12-07T05:25:34+05:30",
+      "end": "2026-12-07T07:34:19+05:30",
       "segments": [
         {
           "from": 0,
@@ -75,62 +27,110 @@
       ]
     },
     {
-      "youtube": "KBBta864Ong",
-      "title": "Chandralekha",
-      "start": "2026-12-06T16:46:51+05:30",
-      "end": "2026-12-06T19:37:42+05:30",
+      "youtube": "CVkZSKEl7O4",
+      "title": "Uppukandam Brothers",
+      "start": "2026-12-07T07:34:19+05:30",
+      "end": "2026-12-07T09:45:00+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10251
+          "to": 7841
         }
       ]
     },
     {
-      "youtube": "hOADuqY6iok",
-      "title": "Minnaminuginum Minnukettu",
-      "start": "2026-12-06T19:37:42+05:30",
-      "end": "2026-12-06T22:02:05+05:30",
+      "youtube": "blf_KJ-LQCQ",
+      "title": "Kunukitta Kozhi",
+      "start": "2026-12-07T09:45:00+05:30",
+      "end": "2026-12-07T11:55:38+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8663
+          "to": 7838
+        }
+      ]
+    },
+    {
+      "youtube": "eeKmGeHPiT4",
+      "title": "Mukunthetta Sumitra Vilikkunnu",
+      "start": "2026-12-07T11:55:38+05:30",
+      "end": "2026-12-07T14:25:25+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8987
+        }
+      ]
+    },
+    {
+      "youtube": "fMc1KYI-orY",
+      "title": "Vellanakalude Nadu",
+      "start": "2026-12-07T14:25:25+05:30",
+      "end": "2026-12-07T16:41:47+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8182
+        }
+      ]
+    },
+    {
+      "youtube": "3Wt-6kRCgP0",
+      "title": "Aalibabayum Aararakallanmarum",
+      "start": "2026-12-07T16:41:47+05:30",
+      "end": "2026-12-07T18:39:14+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7047
+        }
+      ]
+    },
+    {
+      "youtube": "tyJ2O3Y6qk0",
+      "title": "Hallo",
+      "start": "2026-12-07T18:39:14+05:30",
+      "end": "2026-12-07T21:04:16+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8702
+        }
+      ]
+    },
+    {
+      "youtube": "asffbk9CSI8",
+      "title": "Thanneer Mathan Dinangal",
+      "start": "2026-12-07T21:04:16+05:30",
+      "end": "2026-12-07T23:20:01+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8145
+        }
+      ]
+    },
+    {
+      "youtube": "iAb1SgB1hwg",
+      "title": "Sandesham",
+      "start": "2026-12-07T23:20:01+05:30",
+      "end": "2026-12-08T01:35:12+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8111
         }
       ]
     },
     {
       "youtube": "N-_uc9HoouY",
       "title": "Pattanapravesham",
-      "start": "2026-12-06T22:02:05+05:30",
-      "end": "2026-12-07T24:21:51+05:30",
+      "start": "2026-12-08T01:35:12+05:30",
+      "end": "2026-12-08T03:54:58+05:30",
       "segments": [
         {
           "from": 0,
           "to": 8386
-        }
-      ]
-    },
-    {
-      "youtube": "ZKKazEWcFwQ",
-      "title": "Hitler",
-      "start": "2026-12-07T24:21:51+05:30",
-      "end": "2026-12-07T02:37:54+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8163
-        }
-      ]
-    },
-    {
-      "youtube": "NmU-3Xh5FB8",
-      "title": "Gajakesariyogam",
-      "start": "2026-12-07T02:37:54+05:30",
-      "end": "2026-12-07T04:45:33+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7659
         }
       ]
     }

@@ -1,96 +1,12 @@
 {
   "band": "malayalam-thriller",
-  "generated": "2026-12-06T08:02:15+05:30",
+  "generated": "2026-12-07T08:14:54+05:30",
   "slots": [
-    {
-      "youtube": "jb5FMCr1rSc",
-      "title": "Devadoothan",
-      "start": "2026-12-06T03:00:00+05:30",
-      "end": "2026-12-06T05:16:16+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8176
-        }
-      ]
-    },
-    {
-      "youtube": "Bt_dmXcnNsY",
-      "title": "Sainyam",
-      "start": "2026-12-06T05:16:16+05:30",
-      "end": "2026-12-06T07:46:30+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 9014
-        }
-      ]
-    },
-    {
-      "youtube": "9BGliAPpLwI",
-      "title": "Moonnam Mura",
-      "start": "2026-12-06T07:46:30+05:30",
-      "end": "2026-12-06T10:00:23+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8033
-        }
-      ]
-    },
-    {
-      "youtube": "hYcKURLPSBg",
-      "title": "Cover Story",
-      "start": "2026-12-06T10:00:23+05:30",
-      "end": "2026-12-06T12:11:55+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7892
-        }
-      ]
-    },
-    {
-      "youtube": "ToZs_GSij8U",
-      "title": "Oru Abhibhashakante Case Diary",
-      "start": "2026-12-06T12:11:55+05:30",
-      "end": "2026-12-06T14:18:24+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7589
-        }
-      ]
-    },
-    {
-      "youtube": "VdN4RgPTyAE",
-      "title": "The Tiger",
-      "start": "2026-12-06T14:18:24+05:30",
-      "end": "2026-12-06T16:32:45+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8061
-        }
-      ]
-    },
-    {
-      "youtube": "ZThJXu2eKw4",
-      "title": "Ee Thanutha Veluppan Kalathu",
-      "start": "2026-12-06T16:32:45+05:30",
-      "end": "2026-12-06T18:51:41+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8336
-        }
-      ]
-    },
     {
       "youtube": "jzswDqpoeQY",
       "title": "Robin Hood",
-      "start": "2026-12-06T18:51:41+05:30",
-      "end": "2026-12-06T21:13:08+05:30",
+      "start": "2026-12-07T03:00:00+05:30",
+      "end": "2026-12-07T05:21:27+05:30",
       "segments": [
         {
           "from": 0,
@@ -99,38 +15,122 @@
       ]
     },
     {
-      "youtube": "SzwStt19vtw",
-      "title": "Memories",
-      "start": "2026-12-06T21:13:08+05:30",
-      "end": "2026-12-06T23:36:17+05:30",
+      "youtube": "ToZs_GSij8U",
+      "title": "Oru Abhibhashakante Case Diary",
+      "start": "2026-12-07T05:21:27+05:30",
+      "end": "2026-12-07T07:27:56+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8589
-        }
-      ]
-    },
-    {
-      "youtube": "GKzQXfJb2iM",
-      "title": "Customs Diary",
-      "start": "2026-12-06T23:36:17+05:30",
-      "end": "2026-12-07T01:39:24+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7387
+          "to": 7589
         }
       ]
     },
     {
       "youtube": "hkHesHZGFxM",
       "title": "Detective",
-      "start": "2026-12-07T01:39:24+05:30",
-      "end": "2026-12-07T03:53:31+05:30",
+      "start": "2026-12-07T07:27:56+05:30",
+      "end": "2026-12-07T09:42:03+05:30",
       "segments": [
         {
           "from": 0,
           "to": 8047
+        }
+      ]
+    },
+    {
+      "youtube": "Bt_dmXcnNsY",
+      "title": "Sainyam",
+      "start": "2026-12-07T09:42:03+05:30",
+      "end": "2026-12-07T12:12:17+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9014
+        }
+      ]
+    },
+    {
+      "youtube": "ZThJXu2eKw4",
+      "title": "Ee Thanutha Veluppan Kalathu",
+      "start": "2026-12-07T12:12:17+05:30",
+      "end": "2026-12-07T14:31:13+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8336
+        }
+      ]
+    },
+    {
+      "youtube": "jb5FMCr1rSc",
+      "title": "Devadoothan",
+      "start": "2026-12-07T14:31:13+05:30",
+      "end": "2026-12-07T16:47:29+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8176
+        }
+      ]
+    },
+    {
+      "youtube": "9BGliAPpLwI",
+      "title": "Moonnam Mura",
+      "start": "2026-12-07T16:47:29+05:30",
+      "end": "2026-12-07T19:01:22+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8033
+        }
+      ]
+    },
+    {
+      "youtube": "O_j4Lacy64c",
+      "title": "Witness",
+      "start": "2026-12-07T19:01:22+05:30",
+      "end": "2026-12-07T21:14:44+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8002
+        }
+      ]
+    },
+    {
+      "youtube": "1t2OVFYzP1A",
+      "title": "Utharam",
+      "start": "2026-12-07T21:14:44+05:30",
+      "end": "2026-12-07T23:22:40+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7676
+        }
+      ]
+    },
+    {
+      "youtube": "VM1rLiBDR6g",
+      "title": "Indraprastham",
+      "start": "2026-12-07T23:22:40+05:30",
+      "end": "2026-12-08T01:48:03+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8723
+        }
+      ]
+    },
+    {
+      "youtube": "VdN4RgPTyAE",
+      "title": "The Tiger",
+      "start": "2026-12-08T01:48:03+05:30",
+      "end": "2026-12-08T04:02:24+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8061
         }
       ]
     }

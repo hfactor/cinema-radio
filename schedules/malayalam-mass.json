@@ -1,36 +1,12 @@
 {
   "band": "malayalam-mass",
-  "generated": "2026-12-06T08:02:15+05:30",
+  "generated": "2026-12-07T08:14:54+05:30",
   "slots": [
-    {
-      "youtube": "sX-mOuh6FY0",
-      "title": "Pingami",
-      "start": "2026-12-06T03:00:00+05:30",
-      "end": "2026-12-06T05:18:45+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8325
-        }
-      ]
-    },
-    {
-      "youtube": "KmRVJ8ZFew0",
-      "title": "Vazhunnor",
-      "start": "2026-12-06T05:18:45+05:30",
-      "end": "2026-12-06T07:53:54+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 9309
-        }
-      ]
-    },
     {
       "youtube": "WBzhUsblFNA",
       "title": "Lelam",
-      "start": "2026-12-06T07:53:54+05:30",
-      "end": "2026-12-06T10:50:46+05:30",
+      "start": "2026-12-07T03:00:00+05:30",
+      "end": "2026-12-07T05:56:52+05:30",
       "segments": [
         {
           "from": 0,
@@ -39,10 +15,70 @@
       ]
     },
     {
+      "youtube": "Z3g5qGQK7eI",
+      "title": "Narasimham",
+      "start": "2026-12-07T05:56:52+05:30",
+      "end": "2026-12-07T08:51:44+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10492
+        }
+      ]
+    },
+    {
+      "youtube": "2qKelKBAdlo",
+      "title": "Dubai",
+      "start": "2026-12-07T08:51:44+05:30",
+      "end": "2026-12-07T11:42:38+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10254
+        }
+      ]
+    },
+    {
+      "youtube": "aUgN8AZQoPo",
+      "title": "Ramji Rao Speaking",
+      "start": "2026-12-07T11:42:38+05:30",
+      "end": "2026-12-07T14:03:20+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8442
+        }
+      ]
+    },
+    {
+      "youtube": "dJmHzy4sqn0",
+      "title": "Sthalathe Pradhana Payyans",
+      "start": "2026-12-07T14:03:20+05:30",
+      "end": "2026-12-07T16:32:09+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8929
+        }
+      ]
+    },
+    {
+      "youtube": "cxW9_c15JHg",
+      "title": "Sathyameva Jayathe",
+      "start": "2026-12-07T16:32:09+05:30",
+      "end": "2026-12-07T19:21:06+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10137
+        }
+      ]
+    },
+    {
       "youtube": "I5eQkEBVoYo",
       "title": "Praja",
-      "start": "2026-12-06T10:50:46+05:30",
-      "end": "2026-12-06T13:47:50+05:30",
+      "start": "2026-12-07T19:21:06+05:30",
+      "end": "2026-12-07T22:18:10+05:30",
       "segments": [
         {
           "from": 0,
@@ -51,34 +87,10 @@
       ]
     },
     {
-      "youtube": "Nzuk7ASdjj8",
-      "title": "Irupatham Nootand",
-      "start": "2026-12-06T13:47:50+05:30",
-      "end": "2026-12-06T16:01:07+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7997
-        }
-      ]
-    },
-    {
-      "youtube": "qTAiwIPvYSA",
-      "title": "Iyobinte Pusthakam",
-      "start": "2026-12-06T16:01:07+05:30",
-      "end": "2026-12-06T18:37:45+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 9398
-        }
-      ]
-    },
-    {
       "youtube": "vD0GHOyZers",
       "title": "Big B",
-      "start": "2026-12-06T18:37:45+05:30",
-      "end": "2026-12-06T20:48:05+05:30",
+      "start": "2026-12-07T22:18:10+05:30",
+      "end": "2026-12-08T24:28:30+05:30",
       "segments": [
         {
           "from": 0,
@@ -87,38 +99,14 @@
       ]
     },
     {
-      "youtube": "LLAPYs7YlQI",
-      "title": "Commissioner",
-      "start": "2026-12-06T20:48:05+05:30",
-      "end": "2026-12-06T23:42:55+05:30",
+      "youtube": "E45xT6pWM2M",
+      "title": "Adhwaytham",
+      "start": "2026-12-08T24:28:30+05:30",
+      "end": "2026-12-08T03:21:24+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10490
-        }
-      ]
-    },
-    {
-      "youtube": "BN3adoH7XSY",
-      "title": "Lokanathan IAS",
-      "start": "2026-12-06T23:42:55+05:30",
-      "end": "2026-12-07T01:25:11+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 6136
-        }
-      ]
-    },
-    {
-      "youtube": "Wf9JIaHlU7w",
-      "title": "Jana Gana Mana",
-      "start": "2026-12-07T01:25:11+05:30",
-      "end": "2026-12-07T03:53:49+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8918
+          "to": 10374
         }
       ]
     }
