@@ -1,84 +1,12 @@
 {
   "band": "malayalam-comedy",
-  "generated": "2026-12-09T11:28:59+05:30",
+  "generated": "2026-12-10T15:21:22+05:30",
   "slots": [
-    {
-      "youtube": "c7wDkHdM5Gk",
-      "title": "Panchavadi Palam",
-      "start": "2026-12-09T03:00:00+05:30",
-      "end": "2026-12-09T05:10:56+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7856
-        }
-      ]
-    },
-    {
-      "youtube": "iAb1SgB1hwg",
-      "title": "Sandesham",
-      "start": "2026-12-09T05:10:56+05:30",
-      "end": "2026-12-09T07:26:07+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8111
-        }
-      ]
-    },
-    {
-      "youtube": "_bBEvH9bb-4",
-      "title": "Thalayanamanthram",
-      "start": "2026-12-09T07:26:07+05:30",
-      "end": "2026-12-09T09:33:38+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7651
-        }
-      ]
-    },
-    {
-      "youtube": "GtgJJotwcRQ",
-      "title": "Summer in Bethlehem",
-      "start": "2026-12-09T09:33:38+05:30",
-      "end": "2026-12-09T12:08:25+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 9287
-        }
-      ]
-    },
-    {
-      "youtube": "3x5rELI_ihA",
-      "title": "Simhavalan Menon",
-      "start": "2026-12-09T12:08:25+05:30",
-      "end": "2026-12-09T14:28:23+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8398
-        }
-      ]
-    },
-    {
-      "youtube": "eeKmGeHPiT4",
-      "title": "Mukunthetta Sumitra Vilikkunnu",
-      "start": "2026-12-09T14:28:23+05:30",
-      "end": "2026-12-09T16:58:10+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8987
-        }
-      ]
-    },
     {
       "youtube": "KBBta864Ong",
       "title": "Chandralekha",
-      "start": "2026-12-09T16:58:10+05:30",
-      "end": "2026-12-09T19:49:01+05:30",
+      "start": "2026-12-10T03:00:00+05:30",
+      "end": "2026-12-10T05:50:51+05:30",
       "segments": [
         {
           "from": 0,
@@ -87,50 +15,134 @@
       ]
     },
     {
-      "youtube": "tnUApaINfwg",
-      "title": "Kavadiyattam",
-      "start": "2026-12-09T19:49:01+05:30",
-      "end": "2026-12-09T21:57:19+05:30",
+      "youtube": "7wCxFzs5JsM",
+      "title": "Pavam Pavam Rajakumaran",
+      "start": "2026-12-10T05:50:51+05:30",
+      "end": "2026-12-10T07:50:47+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 7698
+          "to": 7196
         }
       ]
     },
     {
-      "youtube": "jqlKkPdm1AU",
-      "title": "Pattanapravesham (1988)",
-      "start": "2026-12-09T21:57:19+05:30",
-      "end": "2026-12-10T24:17:12+05:30",
+      "youtube": "n-vuT-GfF0g",
+      "title": "Thenkasipattanam",
+      "start": "2026-12-10T07:50:47+05:30",
+      "end": "2026-12-10T09:58:35+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8393
+          "to": 7668
         }
       ]
     },
     {
-      "youtube": "KByu58dvUJA",
-      "title": "Chattambinadu",
-      "start": "2026-12-10T24:17:12+05:30",
-      "end": "2026-12-10T02:18:47+05:30",
+      "youtube": "gF3X54sk0hc",
+      "title": "Kalyanaraman",
+      "start": "2026-12-10T09:58:35+05:30",
+      "end": "2026-12-10T12:10:24+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 7295
+          "to": 7909
         }
       ]
     },
     {
-      "youtube": "U3P9m8X--Sg",
-      "title": "Grama Panchaayath",
-      "start": "2026-12-10T02:18:47+05:30",
-      "end": "2026-12-10T04:34:48+05:30",
+      "youtube": "BfQ5mgl0Ojw",
+      "title": "Kudumba Kodathi",
+      "start": "2026-12-10T12:10:24+05:30",
+      "end": "2026-12-10T14:25:14+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8161
+          "to": 8090
+        }
+      ]
+    },
+    {
+      "youtube": "yXnh6yb0oz4",
+      "title": "Ponmuttayidunna Tharavu",
+      "start": "2026-12-10T14:25:14+05:30",
+      "end": "2026-12-10T16:28:48+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7414
+        }
+      ]
+    },
+    {
+      "youtube": "MJg2fqrF2Tw",
+      "title": "Mayavi",
+      "start": "2026-12-10T16:28:48+05:30",
+      "end": "2026-12-10T18:33:29+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7481
+        }
+      ]
+    },
+    {
+      "youtube": "eSIn0GOQRds",
+      "title": "Aramana Veedum Anjoorekkarum",
+      "start": "2026-12-10T18:33:29+05:30",
+      "end": "2026-12-10T20:27:14+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 6825
+        }
+      ]
+    },
+    {
+      "youtube": "7rkNmfIZ3RQ",
+      "title": "Kalyanji Anandji",
+      "start": "2026-12-10T20:27:14+05:30",
+      "end": "2026-12-10T22:25:08+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7074
+        }
+      ]
+    },
+    {
+      "youtube": "84o2X2Ebim4",
+      "title": "English Medium",
+      "start": "2026-12-10T22:25:08+05:30",
+      "end": "2026-12-11T24:37:00+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7912
+        }
+      ]
+    },
+    {
+      "youtube": "Mg_C3ZvOyro",
+      "title": "Achan Raajaavu Appan Jethaavu",
+      "start": "2026-12-11T24:37:00+05:30",
+      "end": "2026-12-11T02:43:51+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7611
+        }
+      ]
+    },
+    {
+      "youtube": "ibw3-fIrgbY",
+      "title": "Aadu 2",
+      "start": "2026-12-11T02:43:51+05:30",
+      "end": "2026-12-11T05:16:39+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9168
         }
       ]
     }
