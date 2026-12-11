@@ -1,72 +1,36 @@
 {
   "band": "malayalam-mass",
-  "generated": "2026-12-10T15:21:22+05:30",
+  "generated": "2026-12-11T16:30:13+05:30",
   "slots": [
     {
-      "youtube": "KmRVJ8ZFew0",
-      "title": "Vazhunnor",
-      "start": "2026-12-10T03:00:00+05:30",
-      "end": "2026-12-10T05:35:09+05:30",
+      "youtube": "1sEWgYDJjPw",
+      "title": "Olympian Anthony Adam",
+      "start": "2026-12-11T03:00:00+05:30",
+      "end": "2026-12-11T05:33:02+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9309
+          "to": 9182
         }
       ]
     },
     {
-      "youtube": "Wf9JIaHlU7w",
-      "title": "Jana Gana Mana",
-      "start": "2026-12-10T05:35:09+05:30",
-      "end": "2026-12-10T08:03:47+05:30",
+      "youtube": "cxW9_c15JHg",
+      "title": "Sathyameva Jayathe",
+      "start": "2026-12-11T05:33:02+05:30",
+      "end": "2026-12-11T08:21:59+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8918
-        }
-      ]
-    },
-    {
-      "youtube": "H88LQE0vJRw",
-      "title": "Harikrishnans",
-      "start": "2026-12-10T08:03:47+05:30",
-      "end": "2026-12-10T10:38:07+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 9260
-        }
-      ]
-    },
-    {
-      "youtube": "E45xT6pWM2M",
-      "title": "Adhwaytham",
-      "start": "2026-12-10T10:38:07+05:30",
-      "end": "2026-12-10T13:31:01+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10374
-        }
-      ]
-    },
-    {
-      "youtube": "-FPFH5WwMhU",
-      "title": "Aaraam Thampuran",
-      "start": "2026-12-10T13:31:01+05:30",
-      "end": "2026-12-10T16:25:40+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10479
+          "to": 10137
         }
       ]
     },
     {
       "youtube": "nUQre7zjGKE",
       "title": "Ekalavyan",
-      "start": "2026-12-10T16:25:40+05:30",
-      "end": "2026-12-10T19:04:11+05:30",
+      "start": "2026-12-11T08:21:59+05:30",
+      "end": "2026-12-11T11:00:30+05:30",
       "segments": [
         {
           "from": 0,
@@ -75,38 +39,74 @@
       ]
     },
     {
-      "youtube": "I5eQkEBVoYo",
-      "title": "Praja",
-      "start": "2026-12-10T19:04:11+05:30",
-      "end": "2026-12-10T22:01:15+05:30",
+      "youtube": "zI8sWVDlZMI",
+      "title": "Simhasanam",
+      "start": "2026-12-11T11:00:30+05:30",
+      "end": "2026-12-11T13:28:50+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10624
+          "to": 8900
         }
       ]
     },
     {
-      "youtube": "Q4BPekFLj1c",
-      "title": "Rakshasa Rajavu",
-      "start": "2026-12-10T22:01:15+05:30",
-      "end": "2026-12-11T24:45:14+05:30",
+      "youtube": "E45xT6pWM2M",
+      "title": "Adhwaytham",
+      "start": "2026-12-11T13:28:50+05:30",
+      "end": "2026-12-11T16:21:44+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9839
+          "to": 10374
         }
       ]
     },
     {
-      "youtube": "cxW9_c15JHg",
-      "title": "Sathyameva Jayathe",
-      "start": "2026-12-11T24:45:14+05:30",
-      "end": "2026-12-11T03:34:11+05:30",
+      "youtube": "LLAPYs7YlQI",
+      "title": "Commissioner",
+      "start": "2026-12-11T16:21:44+05:30",
+      "end": "2026-12-11T19:16:34+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10137
+          "to": 10490
+        }
+      ]
+    },
+    {
+      "youtube": "1CElrdKfAns",
+      "title": "Pattalam",
+      "start": "2026-12-11T19:16:34+05:30",
+      "end": "2026-12-11T21:52:00+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9326
+        }
+      ]
+    },
+    {
+      "youtube": "9znDKVinNFM",
+      "title": "Pathram",
+      "start": "2026-12-11T21:52:00+05:30",
+      "end": "2026-12-12T24:49:42+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10662
+        }
+      ]
+    },
+    {
+      "youtube": "vD0GHOyZers",
+      "title": "Big B",
+      "start": "2026-12-12T24:49:42+05:30",
+      "end": "2026-12-12T03:00:02+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7820
         }
       ]
     }
