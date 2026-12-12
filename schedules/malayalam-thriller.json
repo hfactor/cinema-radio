@@ -1,48 +1,12 @@
 {
   "band": "malayalam-thriller",
-  "generated": "2026-12-11T16:30:13+05:30",
+  "generated": "2026-12-12T16:48:39+05:30",
   "slots": [
-    {
-      "youtube": "VM1rLiBDR6g",
-      "title": "Indraprastham",
-      "start": "2026-12-11T03:00:00+05:30",
-      "end": "2026-12-11T05:25:23+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8723
-        }
-      ]
-    },
-    {
-      "youtube": "hYcKURLPSBg",
-      "title": "Cover Story",
-      "start": "2026-12-11T05:25:23+05:30",
-      "end": "2026-12-11T07:36:55+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7892
-        }
-      ]
-    },
-    {
-      "youtube": "jzswDqpoeQY",
-      "title": "Robin Hood",
-      "start": "2026-12-11T07:36:55+05:30",
-      "end": "2026-12-11T09:58:22+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8487
-        }
-      ]
-    },
     {
       "youtube": "jb5FMCr1rSc",
       "title": "Devadoothan",
-      "start": "2026-12-11T09:58:22+05:30",
-      "end": "2026-12-11T12:14:38+05:30",
+      "start": "2026-12-12T03:00:00+05:30",
+      "end": "2026-12-12T05:16:16+05:30",
       "segments": [
         {
           "from": 0,
@@ -51,34 +15,34 @@
       ]
     },
     {
-      "youtube": "Bt_dmXcnNsY",
-      "title": "Sainyam",
-      "start": "2026-12-11T12:14:38+05:30",
-      "end": "2026-12-11T14:44:52+05:30",
+      "youtube": "VdN4RgPTyAE",
+      "title": "The Tiger",
+      "start": "2026-12-12T05:16:16+05:30",
+      "end": "2026-12-12T07:30:37+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9014
+          "to": 8061
         }
       ]
     },
     {
-      "youtube": "40DnL80mUU0",
-      "title": "Manichitrathazhu",
-      "start": "2026-12-11T14:44:52+05:30",
-      "end": "2026-12-11T17:14:47+05:30",
+      "youtube": "VM1rLiBDR6g",
+      "title": "Indraprastham",
+      "start": "2026-12-12T07:30:37+05:30",
+      "end": "2026-12-12T09:56:00+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8995
+          "to": 8723
         }
       ]
     },
     {
       "youtube": "9BGliAPpLwI",
       "title": "Moonnam Mura",
-      "start": "2026-12-11T17:14:47+05:30",
-      "end": "2026-12-11T19:28:40+05:30",
+      "start": "2026-12-12T09:56:00+05:30",
+      "end": "2026-12-12T12:09:53+05:30",
       "segments": [
         {
           "from": 0,
@@ -87,34 +51,70 @@
       ]
     },
     {
-      "youtube": "ToZs_GSij8U",
-      "title": "Oru Abhibhashakante Case Diary",
-      "start": "2026-12-11T19:28:40+05:30",
-      "end": "2026-12-11T21:35:09+05:30",
+      "youtube": "gfR5HPg-jJA",
+      "title": "Vargam",
+      "start": "2026-12-12T12:09:53+05:30",
+      "end": "2026-12-12T14:32:43+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 7589
+          "to": 8570
         }
       ]
     },
     {
-      "youtube": "ZThJXu2eKw4",
-      "title": "Ee Thanutha Veluppan Kalathu",
-      "start": "2026-12-11T21:35:09+05:30",
-      "end": "2026-12-11T23:54:05+05:30",
+      "youtube": "hYcKURLPSBg",
+      "title": "Cover Story",
+      "start": "2026-12-12T14:32:43+05:30",
+      "end": "2026-12-12T16:44:15+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8336
+          "to": 7892
+        }
+      ]
+    },
+    {
+      "youtube": "40DnL80mUU0",
+      "title": "Manichitrathazhu",
+      "start": "2026-12-12T16:44:15+05:30",
+      "end": "2026-12-12T19:14:10+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8995
+        }
+      ]
+    },
+    {
+      "youtube": "Bt_dmXcnNsY",
+      "title": "Sainyam",
+      "start": "2026-12-12T19:14:10+05:30",
+      "end": "2026-12-12T21:44:24+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9014
+        }
+      ]
+    },
+    {
+      "youtube": "O_j4Lacy64c",
+      "title": "Witness",
+      "start": "2026-12-12T21:44:24+05:30",
+      "end": "2026-12-12T23:57:46+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8002
         }
       ]
     },
     {
       "youtube": "1t2OVFYzP1A",
       "title": "Utharam",
-      "start": "2026-12-11T23:54:05+05:30",
-      "end": "2026-12-12T02:02:01+05:30",
+      "start": "2026-12-12T23:57:46+05:30",
+      "end": "2026-12-13T02:05:42+05:30",
       "segments": [
         {
           "from": 0,
@@ -125,8 +125,8 @@
     {
       "youtube": "hkHesHZGFxM",
       "title": "Detective",
-      "start": "2026-12-12T02:02:01+05:30",
-      "end": "2026-12-12T04:16:08+05:30",
+      "start": "2026-12-13T02:05:42+05:30",
+      "end": "2026-12-13T04:19:49+05:30",
       "segments": [
         {
           "from": 0,

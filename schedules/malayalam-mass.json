@@ -1,12 +1,60 @@
 {
   "band": "malayalam-mass",
-  "generated": "2026-12-11T16:30:13+05:30",
+  "generated": "2026-12-12T16:48:39+05:30",
   "slots": [
+    {
+      "youtube": "BN3adoH7XSY",
+      "title": "Lokanathan IAS",
+      "start": "2026-12-12T03:00:00+05:30",
+      "end": "2026-12-12T04:42:16+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 6136
+        }
+      ]
+    },
+    {
+      "youtube": "Nzuk7ASdjj8",
+      "title": "Irupatham Nootand",
+      "start": "2026-12-12T04:42:16+05:30",
+      "end": "2026-12-12T06:55:33+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7997
+        }
+      ]
+    },
+    {
+      "youtube": "vD0GHOyZers",
+      "title": "Big B",
+      "start": "2026-12-12T06:55:33+05:30",
+      "end": "2026-12-12T09:05:53+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7820
+        }
+      ]
+    },
+    {
+      "youtube": "HUGaoyFF0Ys",
+      "title": "Yuvathurkki",
+      "start": "2026-12-12T09:05:53+05:30",
+      "end": "2026-12-12T11:34:53+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8940
+        }
+      ]
+    },
     {
       "youtube": "1sEWgYDJjPw",
       "title": "Olympian Anthony Adam",
-      "start": "2026-12-11T03:00:00+05:30",
-      "end": "2026-12-11T05:33:02+05:30",
+      "start": "2026-12-12T11:34:53+05:30",
+      "end": "2026-12-12T14:07:55+05:30",
       "segments": [
         {
           "from": 0,
@@ -15,70 +63,34 @@
       ]
     },
     {
-      "youtube": "cxW9_c15JHg",
-      "title": "Sathyameva Jayathe",
-      "start": "2026-12-11T05:33:02+05:30",
-      "end": "2026-12-11T08:21:59+05:30",
+      "youtube": "AzwfbCCouLE",
+      "title": "Onnaman",
+      "start": "2026-12-12T14:07:55+05:30",
+      "end": "2026-12-12T16:55:56+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10137
+          "to": 10081
         }
       ]
     },
     {
-      "youtube": "nUQre7zjGKE",
-      "title": "Ekalavyan",
-      "start": "2026-12-11T08:21:59+05:30",
-      "end": "2026-12-11T11:00:30+05:30",
+      "youtube": "Q4BPekFLj1c",
+      "title": "Rakshasa Rajavu",
+      "start": "2026-12-12T16:55:56+05:30",
+      "end": "2026-12-12T19:39:55+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9511
-        }
-      ]
-    },
-    {
-      "youtube": "zI8sWVDlZMI",
-      "title": "Simhasanam",
-      "start": "2026-12-11T11:00:30+05:30",
-      "end": "2026-12-11T13:28:50+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8900
-        }
-      ]
-    },
-    {
-      "youtube": "E45xT6pWM2M",
-      "title": "Adhwaytham",
-      "start": "2026-12-11T13:28:50+05:30",
-      "end": "2026-12-11T16:21:44+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10374
-        }
-      ]
-    },
-    {
-      "youtube": "LLAPYs7YlQI",
-      "title": "Commissioner",
-      "start": "2026-12-11T16:21:44+05:30",
-      "end": "2026-12-11T19:16:34+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10490
+          "to": 9839
         }
       ]
     },
     {
       "youtube": "1CElrdKfAns",
       "title": "Pattalam",
-      "start": "2026-12-11T19:16:34+05:30",
-      "end": "2026-12-11T21:52:00+05:30",
+      "start": "2026-12-12T19:39:55+05:30",
+      "end": "2026-12-12T22:15:21+05:30",
       "segments": [
         {
           "from": 0,
@@ -87,26 +99,26 @@
       ]
     },
     {
-      "youtube": "9znDKVinNFM",
-      "title": "Pathram",
-      "start": "2026-12-11T21:52:00+05:30",
-      "end": "2026-12-12T24:49:42+05:30",
+      "youtube": "WBzhUsblFNA",
+      "title": "Lelam",
+      "start": "2026-12-12T22:15:21+05:30",
+      "end": "2026-12-13T01:12:13+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10662
+          "to": 10612
         }
       ]
     },
     {
-      "youtube": "vD0GHOyZers",
-      "title": "Big B",
-      "start": "2026-12-12T24:49:42+05:30",
-      "end": "2026-12-12T03:00:02+05:30",
+      "youtube": "cxW9_c15JHg",
+      "title": "Sathyameva Jayathe",
+      "start": "2026-12-13T01:12:13+05:30",
+      "end": "2026-12-13T04:01:10+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 7820
+          "to": 10137
         }
       ]
     }
