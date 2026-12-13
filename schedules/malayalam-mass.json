@@ -1,60 +1,12 @@
 {
   "band": "malayalam-mass",
-  "generated": "2026-12-12T16:48:39+05:30",
+  "generated": "2026-12-13T14:43:08+05:30",
   "slots": [
-    {
-      "youtube": "BN3adoH7XSY",
-      "title": "Lokanathan IAS",
-      "start": "2026-12-12T03:00:00+05:30",
-      "end": "2026-12-12T04:42:16+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 6136
-        }
-      ]
-    },
-    {
-      "youtube": "Nzuk7ASdjj8",
-      "title": "Irupatham Nootand",
-      "start": "2026-12-12T04:42:16+05:30",
-      "end": "2026-12-12T06:55:33+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7997
-        }
-      ]
-    },
-    {
-      "youtube": "vD0GHOyZers",
-      "title": "Big B",
-      "start": "2026-12-12T06:55:33+05:30",
-      "end": "2026-12-12T09:05:53+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7820
-        }
-      ]
-    },
-    {
-      "youtube": "HUGaoyFF0Ys",
-      "title": "Yuvathurkki",
-      "start": "2026-12-12T09:05:53+05:30",
-      "end": "2026-12-12T11:34:53+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8940
-        }
-      ]
-    },
     {
       "youtube": "1sEWgYDJjPw",
       "title": "Olympian Anthony Adam",
-      "start": "2026-12-12T11:34:53+05:30",
-      "end": "2026-12-12T14:07:55+05:30",
+      "start": "2026-12-13T03:00:00+05:30",
+      "end": "2026-12-13T05:33:02+05:30",
       "segments": [
         {
           "from": 0,
@@ -63,22 +15,10 @@
       ]
     },
     {
-      "youtube": "AzwfbCCouLE",
-      "title": "Onnaman",
-      "start": "2026-12-12T14:07:55+05:30",
-      "end": "2026-12-12T16:55:56+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10081
-        }
-      ]
-    },
-    {
       "youtube": "Q4BPekFLj1c",
       "title": "Rakshasa Rajavu",
-      "start": "2026-12-12T16:55:56+05:30",
-      "end": "2026-12-12T19:39:55+05:30",
+      "start": "2026-12-13T05:33:02+05:30",
+      "end": "2026-12-13T08:17:01+05:30",
       "segments": [
         {
           "from": 0,
@@ -87,10 +27,46 @@
       ]
     },
     {
+      "youtube": "GWuVEXKM8RY",
+      "title": "Ustaad",
+      "start": "2026-12-13T08:17:01+05:30",
+      "end": "2026-12-13T11:01:54+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9893
+        }
+      ]
+    },
+    {
+      "youtube": "2qKelKBAdlo",
+      "title": "Dubai",
+      "start": "2026-12-13T11:01:54+05:30",
+      "end": "2026-12-13T13:52:48+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10254
+        }
+      ]
+    },
+    {
+      "youtube": "qTAiwIPvYSA",
+      "title": "Iyobinte Pusthakam",
+      "start": "2026-12-13T13:52:48+05:30",
+      "end": "2026-12-13T16:29:26+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9398
+        }
+      ]
+    },
+    {
       "youtube": "1CElrdKfAns",
       "title": "Pattalam",
-      "start": "2026-12-12T19:39:55+05:30",
-      "end": "2026-12-12T22:15:21+05:30",
+      "start": "2026-12-13T16:29:26+05:30",
+      "end": "2026-12-13T19:04:52+05:30",
       "segments": [
         {
           "from": 0,
@@ -99,26 +75,50 @@
       ]
     },
     {
-      "youtube": "WBzhUsblFNA",
-      "title": "Lelam",
-      "start": "2026-12-12T22:15:21+05:30",
-      "end": "2026-12-13T01:12:13+05:30",
+      "youtube": "Nzuk7ASdjj8",
+      "title": "Irupatham Nootand",
+      "start": "2026-12-13T19:04:52+05:30",
+      "end": "2026-12-13T21:18:09+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10612
+          "to": 7997
         }
       ]
     },
     {
-      "youtube": "cxW9_c15JHg",
-      "title": "Sathyameva Jayathe",
-      "start": "2026-12-13T01:12:13+05:30",
-      "end": "2026-12-13T04:01:10+05:30",
+      "youtube": "F_og2xNdeoo",
+      "title": "Runway",
+      "start": "2026-12-13T21:18:09+05:30",
+      "end": "2026-12-13T23:58:47+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10137
+          "to": 9638
+        }
+      ]
+    },
+    {
+      "youtube": "-FPFH5WwMhU",
+      "title": "Aaraam Thampuran",
+      "start": "2026-12-13T23:58:47+05:30",
+      "end": "2026-12-14T02:53:26+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10479
+        }
+      ]
+    },
+    {
+      "youtube": "dJmHzy4sqn0",
+      "title": "Sthalathe Pradhana Payyans",
+      "start": "2026-12-14T02:53:26+05:30",
+      "end": "2026-12-14T05:22:15+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8929
         }
       ]
     }
