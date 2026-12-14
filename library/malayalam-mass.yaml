@@ -15,8 +15,8 @@ movies:
   - url: https://www.youtube.com/watch?v=I5eQkEBVoYo
     title: Praja
 
-  - url: https://www.youtube.com/watch?v=Wf9JIaHlU7w
-    title: Jana Gana Mana
+# [not-embeddable] - url: https://www.youtube.com/watch?v=Wf9JIaHlU7w
+#     title: Jana Gana Mana
 
   - url: https://www.youtube.com/watch?v=GWuVEXKM8RY
     title: Ustaad
