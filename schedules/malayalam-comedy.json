@@ -1,120 +1,72 @@
 {
   "band": "malayalam-comedy",
-  "generated": "2026-12-15T21:03:01+05:30",
+  "generated": "2026-12-16T15:03:44+05:30",
   "slots": [
     {
-      "youtube": "TvTCsJhsIHU",
-      "title": "Mazhavilkavadi",
-      "start": "2026-12-15T03:00:00+05:30",
-      "end": "2026-12-15T05:06:39+05:30",
+      "youtube": "1L8zjJMmfsQ",
+      "title": "Nadodikattu",
+      "start": "2026-12-16T03:00:00+05:30",
+      "end": "2026-12-16T05:34:00+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 7599
+          "to": 9240
         }
       ]
     },
     {
-      "youtube": "zS5MDOwDQ9A",
-      "title": "Veendum Chila Veettukaryangal",
-      "start": "2026-12-15T05:06:39+05:30",
-      "end": "2026-12-15T07:45:21+05:30",
+      "youtube": "BfQ5mgl0Ojw",
+      "title": "Kudumba Kodathi",
+      "start": "2026-12-16T05:34:00+05:30",
+      "end": "2026-12-16T07:48:50+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9522
+          "to": 8090
         }
       ]
     },
     {
-      "youtube": "IyBQ1VprUMU",
-      "title": "Godfather",
-      "start": "2026-12-15T07:45:21+05:30",
-      "end": "2026-12-15T10:07:22+05:30",
+      "youtube": "ibw3-fIrgbY",
+      "title": "Aadu 2",
+      "start": "2026-12-16T07:48:50+05:30",
+      "end": "2026-12-16T10:21:38+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8521
+          "to": 9168
         }
       ]
     },
     {
-      "youtube": "QlwKwes1qIs",
-      "title": "Mithunam",
-      "start": "2026-12-15T10:07:22+05:30",
-      "end": "2026-12-15T12:32:05+05:30",
+      "youtube": "ZHzyq4-sEj4",
+      "title": "Vellimoonga",
+      "start": "2026-12-16T10:21:38+05:30",
+      "end": "2026-12-16T12:30:21+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8683
+          "to": 7723
         }
       ]
     },
     {
-      "youtube": "hOADuqY6iok",
-      "title": "Minnaminuginum Minnukettu",
-      "start": "2026-12-15T12:32:05+05:30",
-      "end": "2026-12-15T14:56:28+05:30",
+      "youtube": "7wCxFzs5JsM",
+      "title": "Pavam Pavam Rajakumaran",
+      "start": "2026-12-16T12:30:21+05:30",
+      "end": "2026-12-16T14:30:17+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8663
-        }
-      ]
-    },
-    {
-      "youtube": "84o2X2Ebim4",
-      "title": "English Medium",
-      "start": "2026-12-15T14:56:28+05:30",
-      "end": "2026-12-15T17:08:20+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7912
-        }
-      ]
-    },
-    {
-      "youtube": "GtgJJotwcRQ",
-      "title": "Summer in Bethlehem",
-      "start": "2026-12-15T17:08:20+05:30",
-      "end": "2026-12-15T19:43:07+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 9287
-        }
-      ]
-    },
-    {
-      "youtube": "isacm3_fbmA",
-      "title": "Sakshal Sreeman Chathunni",
-      "start": "2026-12-15T19:43:07+05:30",
-      "end": "2026-12-15T21:51:52+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7725
-        }
-      ]
-    },
-    {
-      "youtube": "71cD11uhE_c",
-      "title": "Sreekrishnapurathe Nakshathrathilakkam",
-      "start": "2026-12-15T21:51:52+05:30",
-      "end": "2026-12-16T24:33:59+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 9727
+          "to": 7196
         }
       ]
     },
     {
       "youtube": "xzJhnlxxqpc",
       "title": "Pavam I.A. Ivachan",
-      "start": "2026-12-16T24:33:59+05:30",
-      "end": "2026-12-16T02:50:01+05:30",
+      "start": "2026-12-16T14:30:17+05:30",
+      "end": "2026-12-16T16:46:19+05:30",
       "segments": [
         {
           "from": 0,
@@ -123,14 +75,62 @@
       ]
     },
     {
-      "youtube": "U3P9m8X--Sg",
-      "title": "Grama Panchaayath",
-      "start": "2026-12-16T02:50:01+05:30",
-      "end": "2026-12-16T05:06:02+05:30",
+      "youtube": "HqTOaQh5RnI",
+      "title": "Mannadiar Penninu Chenkotta Checkan",
+      "start": "2026-12-16T16:46:19+05:30",
+      "end": "2026-12-16T18:40:45+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8161
+          "to": 6866
+        }
+      ]
+    },
+    {
+      "youtube": "ocISEYOb9KY",
+      "title": "Megham",
+      "start": "2026-12-16T18:40:45+05:30",
+      "end": "2026-12-16T21:05:08+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8663
+        }
+      ]
+    },
+    {
+      "youtube": "7rkNmfIZ3RQ",
+      "title": "Kalyanji Anandji",
+      "start": "2026-12-16T21:05:08+05:30",
+      "end": "2026-12-16T23:03:02+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7074
+        }
+      ]
+    },
+    {
+      "youtube": "N-_uc9HoouY",
+      "title": "Pattanapravesham",
+      "start": "2026-12-16T23:03:02+05:30",
+      "end": "2026-12-17T01:22:48+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8386
+        }
+      ]
+    },
+    {
+      "youtube": "IyBQ1VprUMU",
+      "title": "Godfather",
+      "start": "2026-12-17T01:22:48+05:30",
+      "end": "2026-12-17T03:44:49+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8521
         }
       ]
     }
