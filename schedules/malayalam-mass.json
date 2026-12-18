@@ -1,108 +1,24 @@
 {
   "band": "malayalam-mass",
-  "generated": "2026-12-17T07:21:57+05:30",
+  "generated": "2026-12-18T06:22:43+05:30",
   "slots": [
     {
-      "youtube": "F_og2xNdeoo",
-      "title": "Runway",
-      "start": "2026-12-17T03:00:00+05:30",
-      "end": "2026-12-17T05:40:38+05:30",
+      "youtube": "2qKelKBAdlo",
+      "title": "Dubai",
+      "start": "2026-12-18T03:00:00+05:30",
+      "end": "2026-12-18T05:50:54+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9638
-        }
-      ]
-    },
-    {
-      "youtube": "WBzhUsblFNA",
-      "title": "Lelam",
-      "start": "2026-12-17T05:40:38+05:30",
-      "end": "2026-12-17T08:37:30+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10612
-        }
-      ]
-    },
-    {
-      "youtube": "vD0GHOyZers",
-      "title": "Big B",
-      "start": "2026-12-17T08:37:30+05:30",
-      "end": "2026-12-17T10:47:50+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7820
-        }
-      ]
-    },
-    {
-      "youtube": "MZMV8ZoduEM",
-      "title": "Phantom",
-      "start": "2026-12-17T10:47:50+05:30",
-      "end": "2026-12-17T13:13:39+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8749
-        }
-      ]
-    },
-    {
-      "youtube": "dJmHzy4sqn0",
-      "title": "Sthalathe Pradhana Payyans",
-      "start": "2026-12-17T13:13:39+05:30",
-      "end": "2026-12-17T15:42:28+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8929
-        }
-      ]
-    },
-    {
-      "youtube": "sX-mOuh6FY0",
-      "title": "Pingami",
-      "start": "2026-12-17T15:42:28+05:30",
-      "end": "2026-12-17T18:01:13+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8325
-        }
-      ]
-    },
-    {
-      "youtube": "cxW9_c15JHg",
-      "title": "Sathyameva Jayathe",
-      "start": "2026-12-17T18:01:13+05:30",
-      "end": "2026-12-17T20:50:10+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10137
-        }
-      ]
-    },
-    {
-      "youtube": "GWuVEXKM8RY",
-      "title": "Ustaad",
-      "start": "2026-12-17T20:50:10+05:30",
-      "end": "2026-12-17T23:35:03+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 9893
+          "to": 10254
         }
       ]
     },
     {
       "youtube": "BN3adoH7XSY",
       "title": "Lokanathan IAS",
-      "start": "2026-12-17T23:35:03+05:30",
-      "end": "2026-12-18T01:17:19+05:30",
+      "start": "2026-12-18T05:50:54+05:30",
+      "end": "2026-12-18T07:33:10+05:30",
       "segments": [
         {
           "from": 0,
@@ -111,10 +27,94 @@
       ]
     },
     {
+      "youtube": "sX-mOuh6FY0",
+      "title": "Pingami",
+      "start": "2026-12-18T07:33:10+05:30",
+      "end": "2026-12-18T09:51:55+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8325
+        }
+      ]
+    },
+    {
+      "youtube": "F_og2xNdeoo",
+      "title": "Runway",
+      "start": "2026-12-18T09:51:55+05:30",
+      "end": "2026-12-18T12:32:33+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9638
+        }
+      ]
+    },
+    {
+      "youtube": "1sEWgYDJjPw",
+      "title": "Olympian Anthony Adam",
+      "start": "2026-12-18T12:32:33+05:30",
+      "end": "2026-12-18T15:05:35+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9182
+        }
+      ]
+    },
+    {
+      "youtube": "vD0GHOyZers",
+      "title": "Big B",
+      "start": "2026-12-18T15:05:35+05:30",
+      "end": "2026-12-18T17:15:55+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7820
+        }
+      ]
+    },
+    {
+      "youtube": "aUgN8AZQoPo",
+      "title": "Ramji Rao Speaking",
+      "start": "2026-12-18T17:15:55+05:30",
+      "end": "2026-12-18T19:36:37+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8442
+        }
+      ]
+    },
+    {
+      "youtube": "Z3g5qGQK7eI",
+      "title": "Narasimham",
+      "start": "2026-12-18T19:36:37+05:30",
+      "end": "2026-12-18T22:31:29+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10492
+        }
+      ]
+    },
+    {
+      "youtube": "nUQre7zjGKE",
+      "title": "Ekalavyan",
+      "start": "2026-12-18T22:31:29+05:30",
+      "end": "2026-12-19T01:10:00+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9511
+        }
+      ]
+    },
+    {
       "youtube": "-FPFH5WwMhU",
       "title": "Aaraam Thampuran",
-      "start": "2026-12-18T01:17:19+05:30",
-      "end": "2026-12-18T04:11:58+05:30",
+      "start": "2026-12-19T01:10:00+05:30",
+      "end": "2026-12-19T04:04:39+05:30",
       "segments": [
         {
           "from": 0,
