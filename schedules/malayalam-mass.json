@@ -1,24 +1,24 @@
 {
   "band": "malayalam-mass",
-  "generated": "2026-12-18T06:22:43+05:30",
+  "generated": "2026-12-19T06:17:24+05:30",
   "slots": [
     {
-      "youtube": "2qKelKBAdlo",
-      "title": "Dubai",
-      "start": "2026-12-18T03:00:00+05:30",
-      "end": "2026-12-18T05:50:54+05:30",
+      "youtube": "HUGaoyFF0Ys",
+      "title": "Yuvathurkki",
+      "start": "2026-12-19T03:00:00+05:30",
+      "end": "2026-12-19T05:29:00+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10254
+          "to": 8940
         }
       ]
     },
     {
       "youtube": "BN3adoH7XSY",
       "title": "Lokanathan IAS",
-      "start": "2026-12-18T05:50:54+05:30",
-      "end": "2026-12-18T07:33:10+05:30",
+      "start": "2026-12-19T05:29:00+05:30",
+      "end": "2026-12-19T07:11:16+05:30",
       "segments": [
         {
           "from": 0,
@@ -27,34 +27,10 @@
       ]
     },
     {
-      "youtube": "sX-mOuh6FY0",
-      "title": "Pingami",
-      "start": "2026-12-18T07:33:10+05:30",
-      "end": "2026-12-18T09:51:55+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8325
-        }
-      ]
-    },
-    {
-      "youtube": "F_og2xNdeoo",
-      "title": "Runway",
-      "start": "2026-12-18T09:51:55+05:30",
-      "end": "2026-12-18T12:32:33+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 9638
-        }
-      ]
-    },
-    {
       "youtube": "1sEWgYDJjPw",
       "title": "Olympian Anthony Adam",
-      "start": "2026-12-18T12:32:33+05:30",
-      "end": "2026-12-18T15:05:35+05:30",
+      "start": "2026-12-19T07:11:16+05:30",
+      "end": "2026-12-19T09:44:18+05:30",
       "segments": [
         {
           "from": 0,
@@ -63,34 +39,34 @@
       ]
     },
     {
-      "youtube": "vD0GHOyZers",
-      "title": "Big B",
-      "start": "2026-12-18T15:05:35+05:30",
-      "end": "2026-12-18T17:15:55+05:30",
+      "youtube": "KmRVJ8ZFew0",
+      "title": "Vazhunnor",
+      "start": "2026-12-19T09:44:18+05:30",
+      "end": "2026-12-19T12:19:27+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 7820
+          "to": 9309
         }
       ]
     },
     {
-      "youtube": "aUgN8AZQoPo",
-      "title": "Ramji Rao Speaking",
-      "start": "2026-12-18T17:15:55+05:30",
-      "end": "2026-12-18T19:36:37+05:30",
+      "youtube": "I5eQkEBVoYo",
+      "title": "Praja",
+      "start": "2026-12-19T12:19:27+05:30",
+      "end": "2026-12-19T15:16:31+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8442
+          "to": 10624
         }
       ]
     },
     {
       "youtube": "Z3g5qGQK7eI",
       "title": "Narasimham",
-      "start": "2026-12-18T19:36:37+05:30",
-      "end": "2026-12-18T22:31:29+05:30",
+      "start": "2026-12-19T15:16:31+05:30",
+      "end": "2026-12-19T18:11:23+05:30",
       "segments": [
         {
           "from": 0,
@@ -99,26 +75,50 @@
       ]
     },
     {
-      "youtube": "nUQre7zjGKE",
-      "title": "Ekalavyan",
-      "start": "2026-12-18T22:31:29+05:30",
-      "end": "2026-12-19T01:10:00+05:30",
+      "youtube": "LLAPYs7YlQI",
+      "title": "Commissioner",
+      "start": "2026-12-19T18:11:23+05:30",
+      "end": "2026-12-19T21:06:13+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9511
+          "to": 10490
         }
       ]
     },
     {
-      "youtube": "-FPFH5WwMhU",
-      "title": "Aaraam Thampuran",
-      "start": "2026-12-19T01:10:00+05:30",
-      "end": "2026-12-19T04:04:39+05:30",
+      "youtube": "H88LQE0vJRw",
+      "title": "Harikrishnans",
+      "start": "2026-12-19T21:06:13+05:30",
+      "end": "2026-12-19T23:40:33+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10479
+          "to": 9260
+        }
+      ]
+    },
+    {
+      "youtube": "sX-mOuh6FY0",
+      "title": "Pingami",
+      "start": "2026-12-19T23:40:33+05:30",
+      "end": "2026-12-20T01:59:18+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8325
+        }
+      ]
+    },
+    {
+      "youtube": "Nzuk7ASdjj8",
+      "title": "Irupatham Nootand",
+      "start": "2026-12-20T01:59:18+05:30",
+      "end": "2026-12-20T04:12:35+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7997
         }
       ]
     }

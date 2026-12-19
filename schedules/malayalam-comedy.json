@@ -1,120 +1,12 @@
 {
   "band": "malayalam-comedy",
-  "generated": "2026-12-18T06:22:43+05:30",
+  "generated": "2026-12-19T06:17:24+05:30",
   "slots": [
-    {
-      "youtube": "CVkZSKEl7O4",
-      "title": "Uppukandam Brothers",
-      "start": "2026-12-18T03:00:00+05:30",
-      "end": "2026-12-18T05:10:41+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7841
-        }
-      ]
-    },
-    {
-      "youtube": "c7wDkHdM5Gk",
-      "title": "Panchavadi Palam",
-      "start": "2026-12-18T05:10:41+05:30",
-      "end": "2026-12-18T07:21:37+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7856
-        }
-      ]
-    },
-    {
-      "youtube": "CQKfDo9JOF4",
-      "title": "Vadakkunokkiyantram",
-      "start": "2026-12-18T07:21:37+05:30",
-      "end": "2026-12-18T09:24:34+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7377
-        }
-      ]
-    },
-    {
-      "youtube": "fMc1KYI-orY",
-      "title": "Vellanakalude Nadu",
-      "start": "2026-12-18T09:24:34+05:30",
-      "end": "2026-12-18T11:40:56+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8182
-        }
-      ]
-    },
-    {
-      "youtube": "TvTCsJhsIHU",
-      "title": "Mazhavilkavadi",
-      "start": "2026-12-18T11:40:56+05:30",
-      "end": "2026-12-18T13:47:35+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7599
-        }
-      ]
-    },
-    {
-      "youtube": "IUcwLkSaHuo",
-      "title": "CID Unnikrishnan B.A. B.Ed.",
-      "start": "2026-12-18T13:47:35+05:30",
-      "end": "2026-12-18T16:13:09+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8734
-        }
-      ]
-    },
-    {
-      "youtube": "_bBEvH9bb-4",
-      "title": "Thalayanamanthram",
-      "start": "2026-12-18T16:13:09+05:30",
-      "end": "2026-12-18T18:20:40+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7651
-        }
-      ]
-    },
-    {
-      "youtube": "gF3X54sk0hc",
-      "title": "Kalyanaraman",
-      "start": "2026-12-18T18:20:40+05:30",
-      "end": "2026-12-18T20:32:29+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7909
-        }
-      ]
-    },
-    {
-      "youtube": "7rkNmfIZ3RQ",
-      "title": "Kalyanji Anandji",
-      "start": "2026-12-18T20:32:29+05:30",
-      "end": "2026-12-18T22:30:23+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7074
-        }
-      ]
-    },
     {
       "youtube": "iAb1SgB1hwg",
       "title": "Sandesham",
-      "start": "2026-12-18T22:30:23+05:30",
-      "end": "2026-12-19T24:45:34+05:30",
+      "start": "2026-12-19T03:00:00+05:30",
+      "end": "2026-12-19T05:15:11+05:30",
       "segments": [
         {
           "from": 0,
@@ -123,14 +15,122 @@
       ]
     },
     {
-      "youtube": "xzJhnlxxqpc",
-      "title": "Pavam I.A. Ivachan",
-      "start": "2026-12-19T24:45:34+05:30",
-      "end": "2026-12-19T03:01:36+05:30",
+      "youtube": "m1zbbDOkkFU",
+      "title": "Pidakkozhi Koovunna Noottandu",
+      "start": "2026-12-19T05:15:11+05:30",
+      "end": "2026-12-19T07:36:08+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8162
+          "to": 8457
+        }
+      ]
+    },
+    {
+      "youtube": "jqlKkPdm1AU",
+      "title": "Pattanapravesham (1988)",
+      "start": "2026-12-19T07:36:08+05:30",
+      "end": "2026-12-19T09:56:01+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8393
+        }
+      ]
+    },
+    {
+      "youtube": "MFHwp26QNr0",
+      "title": "Mookkilla Raajyathu",
+      "start": "2026-12-19T09:56:01+05:30",
+      "end": "2026-12-19T12:08:18+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7937
+        }
+      ]
+    },
+    {
+      "youtube": "TvTCsJhsIHU",
+      "title": "Mazhavilkavadi",
+      "start": "2026-12-19T12:08:18+05:30",
+      "end": "2026-12-19T14:14:57+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7599
+        }
+      ]
+    },
+    {
+      "youtube": "ZKKazEWcFwQ",
+      "title": "Hitler",
+      "start": "2026-12-19T14:14:57+05:30",
+      "end": "2026-12-19T16:31:00+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8163
+        }
+      ]
+    },
+    {
+      "youtube": "17OU--IU3XY",
+      "title": "Mattuppetti Machan",
+      "start": "2026-12-19T16:31:00+05:30",
+      "end": "2026-12-19T18:45:49+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8089
+        }
+      ]
+    },
+    {
+      "youtube": "BfQ5mgl0Ojw",
+      "title": "Kudumba Kodathi",
+      "start": "2026-12-19T18:45:49+05:30",
+      "end": "2026-12-19T21:00:39+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8090
+        }
+      ]
+    },
+    {
+      "youtube": "Mg_C3ZvOyro",
+      "title": "Achan Raajaavu Appan Jethaavu",
+      "start": "2026-12-19T21:00:39+05:30",
+      "end": "2026-12-19T23:07:30+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7611
+        }
+      ]
+    },
+    {
+      "youtube": "ZHzyq4-sEj4",
+      "title": "Vellimoonga",
+      "start": "2026-12-19T23:07:30+05:30",
+      "end": "2026-12-20T01:16:13+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7723
+        }
+      ]
+    },
+    {
+      "youtube": "IyBQ1VprUMU",
+      "title": "Godfather",
+      "start": "2026-12-20T01:16:13+05:30",
+      "end": "2026-12-20T03:38:14+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8521
         }
       ]
     }
