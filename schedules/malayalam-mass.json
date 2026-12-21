@@ -1,24 +1,36 @@
 {
   "band": "malayalam-mass",
-  "generated": "2026-12-20T05:26:52+05:30",
+  "generated": "2026-12-21T06:04:32+05:30",
   "slots": [
     {
-      "youtube": "MZMV8ZoduEM",
-      "title": "Phantom",
-      "start": "2026-12-20T03:00:00+05:30",
-      "end": "2026-12-20T05:25:49+05:30",
+      "youtube": "vD0GHOyZers",
+      "title": "Big B",
+      "start": "2026-12-21T03:00:00+05:30",
+      "end": "2026-12-21T05:10:20+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8749
+          "to": 7820
+        }
+      ]
+    },
+    {
+      "youtube": "Q4BPekFLj1c",
+      "title": "Rakshasa Rajavu",
+      "start": "2026-12-21T05:10:20+05:30",
+      "end": "2026-12-21T07:54:19+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9839
         }
       ]
     },
     {
       "youtube": "nUQre7zjGKE",
       "title": "Ekalavyan",
-      "start": "2026-12-20T05:25:49+05:30",
-      "end": "2026-12-20T08:04:20+05:30",
+      "start": "2026-12-21T07:54:19+05:30",
+      "end": "2026-12-21T10:32:50+05:30",
       "segments": [
         {
           "from": 0,
@@ -27,10 +39,22 @@
       ]
     },
     {
+      "youtube": "KmRVJ8ZFew0",
+      "title": "Vazhunnor",
+      "start": "2026-12-21T10:32:50+05:30",
+      "end": "2026-12-21T13:07:59+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9309
+        }
+      ]
+    },
+    {
       "youtube": "WBzhUsblFNA",
       "title": "Lelam",
-      "start": "2026-12-20T08:04:20+05:30",
-      "end": "2026-12-20T11:01:12+05:30",
+      "start": "2026-12-21T13:07:59+05:30",
+      "end": "2026-12-21T16:04:51+05:30",
       "segments": [
         {
           "from": 0,
@@ -39,74 +63,62 @@
       ]
     },
     {
-      "youtube": "LLAPYs7YlQI",
-      "title": "Commissioner",
-      "start": "2026-12-20T11:01:12+05:30",
-      "end": "2026-12-20T13:56:02+05:30",
+      "youtube": "BN3adoH7XSY",
+      "title": "Lokanathan IAS",
+      "start": "2026-12-21T16:04:51+05:30",
+      "end": "2026-12-21T17:47:07+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10490
+          "to": 6136
         }
       ]
     },
     {
-      "youtube": "H88LQE0vJRw",
-      "title": "Harikrishnans",
-      "start": "2026-12-20T13:56:02+05:30",
-      "end": "2026-12-20T16:30:22+05:30",
+      "youtube": "cxW9_c15JHg",
+      "title": "Sathyameva Jayathe",
+      "start": "2026-12-21T17:47:07+05:30",
+      "end": "2026-12-21T20:36:04+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9260
+          "to": 10137
         }
       ]
     },
     {
-      "youtube": "9znDKVinNFM",
-      "title": "Pathram",
-      "start": "2026-12-20T16:30:22+05:30",
-      "end": "2026-12-20T19:28:04+05:30",
+      "youtube": "HUGaoyFF0Ys",
+      "title": "Yuvathurkki",
+      "start": "2026-12-21T20:36:04+05:30",
+      "end": "2026-12-21T23:05:04+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10662
+          "to": 8940
         }
       ]
     },
     {
-      "youtube": "2qKelKBAdlo",
-      "title": "Dubai",
-      "start": "2026-12-20T19:28:04+05:30",
-      "end": "2026-12-20T22:18:58+05:30",
+      "youtube": "1CElrdKfAns",
+      "title": "Pattalam",
+      "start": "2026-12-21T23:05:04+05:30",
+      "end": "2026-12-22T01:40:30+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10254
+          "to": 9326
         }
       ]
     },
     {
-      "youtube": "qTAiwIPvYSA",
-      "title": "Iyobinte Pusthakam",
-      "start": "2026-12-20T22:18:58+05:30",
-      "end": "2026-12-21T24:55:36+05:30",
+      "youtube": "sX-mOuh6FY0",
+      "title": "Pingami",
+      "start": "2026-12-22T01:40:30+05:30",
+      "end": "2026-12-22T03:59:15+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9398
-        }
-      ]
-    },
-    {
-      "youtube": "aUgN8AZQoPo",
-      "title": "Ramji Rao Speaking",
-      "start": "2026-12-21T24:55:36+05:30",
-      "end": "2026-12-21T03:16:18+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8442
+          "to": 8325
         }
       ]
     }
