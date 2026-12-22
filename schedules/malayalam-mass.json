@@ -1,48 +1,84 @@
 {
   "band": "malayalam-mass",
-  "generated": "2026-12-21T06:04:32+05:30",
+  "generated": "2026-12-22T08:17:35+05:30",
   "slots": [
     {
-      "youtube": "vD0GHOyZers",
-      "title": "Big B",
-      "start": "2026-12-21T03:00:00+05:30",
-      "end": "2026-12-21T05:10:20+05:30",
+      "youtube": "sX-mOuh6FY0",
+      "title": "Pingami",
+      "start": "2026-12-22T03:00:00+05:30",
+      "end": "2026-12-22T05:18:45+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 7820
+          "to": 8325
         }
       ]
     },
     {
-      "youtube": "Q4BPekFLj1c",
-      "title": "Rakshasa Rajavu",
-      "start": "2026-12-21T05:10:20+05:30",
-      "end": "2026-12-21T07:54:19+05:30",
+      "youtube": "AzwfbCCouLE",
+      "title": "Onnaman",
+      "start": "2026-12-22T05:18:45+05:30",
+      "end": "2026-12-22T08:06:46+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9839
+          "to": 10081
         }
       ]
     },
     {
-      "youtube": "nUQre7zjGKE",
-      "title": "Ekalavyan",
-      "start": "2026-12-21T07:54:19+05:30",
-      "end": "2026-12-21T10:32:50+05:30",
+      "youtube": "Nzuk7ASdjj8",
+      "title": "Irupatham Nootand",
+      "start": "2026-12-22T08:06:46+05:30",
+      "end": "2026-12-22T10:20:03+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9511
+          "to": 7997
+        }
+      ]
+    },
+    {
+      "youtube": "E45xT6pWM2M",
+      "title": "Adhwaytham",
+      "start": "2026-12-22T10:20:03+05:30",
+      "end": "2026-12-22T13:12:57+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10374
+        }
+      ]
+    },
+    {
+      "youtube": "GWuVEXKM8RY",
+      "title": "Ustaad",
+      "start": "2026-12-22T13:12:57+05:30",
+      "end": "2026-12-22T15:57:50+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9893
+        }
+      ]
+    },
+    {
+      "youtube": "aUgN8AZQoPo",
+      "title": "Ramji Rao Speaking",
+      "start": "2026-12-22T15:57:50+05:30",
+      "end": "2026-12-22T18:18:32+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8442
         }
       ]
     },
     {
       "youtube": "KmRVJ8ZFew0",
       "title": "Vazhunnor",
-      "start": "2026-12-21T10:32:50+05:30",
-      "end": "2026-12-21T13:07:59+05:30",
+      "start": "2026-12-22T18:18:32+05:30",
+      "end": "2026-12-22T20:53:41+05:30",
       "segments": [
         {
           "from": 0,
@@ -51,58 +87,22 @@
       ]
     },
     {
-      "youtube": "WBzhUsblFNA",
-      "title": "Lelam",
-      "start": "2026-12-21T13:07:59+05:30",
-      "end": "2026-12-21T16:04:51+05:30",
+      "youtube": "1sEWgYDJjPw",
+      "title": "Olympian Anthony Adam",
+      "start": "2026-12-22T20:53:41+05:30",
+      "end": "2026-12-22T23:26:43+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10612
-        }
-      ]
-    },
-    {
-      "youtube": "BN3adoH7XSY",
-      "title": "Lokanathan IAS",
-      "start": "2026-12-21T16:04:51+05:30",
-      "end": "2026-12-21T17:47:07+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 6136
-        }
-      ]
-    },
-    {
-      "youtube": "cxW9_c15JHg",
-      "title": "Sathyameva Jayathe",
-      "start": "2026-12-21T17:47:07+05:30",
-      "end": "2026-12-21T20:36:04+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10137
-        }
-      ]
-    },
-    {
-      "youtube": "HUGaoyFF0Ys",
-      "title": "Yuvathurkki",
-      "start": "2026-12-21T20:36:04+05:30",
-      "end": "2026-12-21T23:05:04+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8940
+          "to": 9182
         }
       ]
     },
     {
       "youtube": "1CElrdKfAns",
       "title": "Pattalam",
-      "start": "2026-12-21T23:05:04+05:30",
-      "end": "2026-12-22T01:40:30+05:30",
+      "start": "2026-12-22T23:26:43+05:30",
+      "end": "2026-12-23T02:02:09+05:30",
       "segments": [
         {
           "from": 0,
@@ -111,14 +111,14 @@
       ]
     },
     {
-      "youtube": "sX-mOuh6FY0",
-      "title": "Pingami",
-      "start": "2026-12-22T01:40:30+05:30",
-      "end": "2026-12-22T03:59:15+05:30",
+      "youtube": "qTAiwIPvYSA",
+      "title": "Iyobinte Pusthakam",
+      "start": "2026-12-23T02:02:09+05:30",
+      "end": "2026-12-23T04:38:47+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8325
+          "to": 9398
         }
       ]
     }
