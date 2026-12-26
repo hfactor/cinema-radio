@@ -1,24 +1,72 @@
 {
   "band": "malayalam-mass",
-  "generated": "2026-12-25T07:01:09+05:30",
+  "generated": "2026-12-26T06:58:11+05:30",
   "slots": [
     {
-      "youtube": "GWuVEXKM8RY",
-      "title": "Ustaad",
-      "start": "2026-12-25T03:00:00+05:30",
-      "end": "2026-12-25T05:44:53+05:30",
+      "youtube": "9znDKVinNFM",
+      "title": "Pathram",
+      "start": "2026-12-26T03:00:00+05:30",
+      "end": "2026-12-26T05:57:42+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9893
+          "to": 10662
+        }
+      ]
+    },
+    {
+      "youtube": "Q4BPekFLj1c",
+      "title": "Rakshasa Rajavu",
+      "start": "2026-12-26T05:57:42+05:30",
+      "end": "2026-12-26T08:41:41+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9839
+        }
+      ]
+    },
+    {
+      "youtube": "HUGaoyFF0Ys",
+      "title": "Yuvathurkki",
+      "start": "2026-12-26T08:41:41+05:30",
+      "end": "2026-12-26T11:10:41+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8940
+        }
+      ]
+    },
+    {
+      "youtube": "KmRVJ8ZFew0",
+      "title": "Vazhunnor",
+      "start": "2026-12-26T11:10:41+05:30",
+      "end": "2026-12-26T13:45:50+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9309
+        }
+      ]
+    },
+    {
+      "youtube": "BN3adoH7XSY",
+      "title": "Lokanathan IAS",
+      "start": "2026-12-26T13:45:50+05:30",
+      "end": "2026-12-26T15:28:06+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 6136
         }
       ]
     },
     {
       "youtube": "1CElrdKfAns",
       "title": "Pattalam",
-      "start": "2026-12-25T05:44:53+05:30",
-      "end": "2026-12-25T08:20:19+05:30",
+      "start": "2026-12-26T15:28:06+05:30",
+      "end": "2026-12-26T18:03:32+05:30",
       "segments": [
         {
           "from": 0,
@@ -27,86 +75,50 @@
       ]
     },
     {
-      "youtube": "MZMV8ZoduEM",
-      "title": "Phantom",
-      "start": "2026-12-25T08:20:19+05:30",
-      "end": "2026-12-25T10:46:08+05:30",
+      "youtube": "qTAiwIPvYSA",
+      "title": "Iyobinte Pusthakam",
+      "start": "2026-12-26T18:03:32+05:30",
+      "end": "2026-12-26T20:40:10+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8749
+          "to": 9398
         }
       ]
     },
     {
-      "youtube": "E45xT6pWM2M",
-      "title": "Adhwaytham",
-      "start": "2026-12-25T10:46:08+05:30",
-      "end": "2026-12-25T13:39:02+05:30",
+      "youtube": "1sEWgYDJjPw",
+      "title": "Olympian Anthony Adam",
+      "start": "2026-12-26T20:40:10+05:30",
+      "end": "2026-12-26T23:13:12+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10374
+          "to": 9182
         }
       ]
     },
     {
-      "youtube": "2qKelKBAdlo",
-      "title": "Dubai",
-      "start": "2026-12-25T13:39:02+05:30",
-      "end": "2026-12-25T16:29:56+05:30",
+      "youtube": "vD0GHOyZers",
+      "title": "Big B",
+      "start": "2026-12-26T23:13:12+05:30",
+      "end": "2026-12-27T01:23:32+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10254
+          "to": 7820
         }
       ]
     },
     {
-      "youtube": "LLAPYs7YlQI",
-      "title": "Commissioner",
-      "start": "2026-12-25T16:29:56+05:30",
-      "end": "2026-12-25T19:24:46+05:30",
+      "youtube": "Nzuk7ASdjj8",
+      "title": "Irupatham Nootand",
+      "start": "2026-12-27T01:23:32+05:30",
+      "end": "2026-12-27T03:36:49+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10490
-        }
-      ]
-    },
-    {
-      "youtube": "I5eQkEBVoYo",
-      "title": "Praja",
-      "start": "2026-12-25T19:24:46+05:30",
-      "end": "2026-12-25T22:21:50+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10624
-        }
-      ]
-    },
-    {
-      "youtube": "cxW9_c15JHg",
-      "title": "Sathyameva Jayathe",
-      "start": "2026-12-25T22:21:50+05:30",
-      "end": "2026-12-26T01:10:47+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10137
-        }
-      ]
-    },
-    {
-      "youtube": "HUGaoyFF0Ys",
-      "title": "Yuvathurkki",
-      "start": "2026-12-26T01:10:47+05:30",
-      "end": "2026-12-26T03:39:47+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8940
+          "to": 7997
         }
       ]
     }
