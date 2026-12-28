@@ -1,72 +1,36 @@
 {
   "band": "malayalam-mass",
-  "generated": "2026-12-27T06:28:30+05:30",
+  "generated": "2026-12-28T06:57:47+05:30",
   "slots": [
     {
-      "youtube": "Nzuk7ASdjj8",
-      "title": "Irupatham Nootand",
-      "start": "2026-12-27T03:00:00+05:30",
-      "end": "2026-12-27T05:13:17+05:30",
+      "youtube": "Q4BPekFLj1c",
+      "title": "Rakshasa Rajavu",
+      "start": "2026-12-28T03:00:00+05:30",
+      "end": "2026-12-28T05:43:59+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 7997
+          "to": 9839
         }
       ]
     },
     {
-      "youtube": "MZMV8ZoduEM",
-      "title": "Phantom",
-      "start": "2026-12-27T05:13:17+05:30",
-      "end": "2026-12-27T07:39:06+05:30",
+      "youtube": "nUQre7zjGKE",
+      "title": "Ekalavyan",
+      "start": "2026-12-28T05:43:59+05:30",
+      "end": "2026-12-28T08:22:30+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8749
-        }
-      ]
-    },
-    {
-      "youtube": "GWuVEXKM8RY",
-      "title": "Ustaad",
-      "start": "2026-12-27T07:39:06+05:30",
-      "end": "2026-12-27T10:23:59+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 9893
-        }
-      ]
-    },
-    {
-      "youtube": "AzwfbCCouLE",
-      "title": "Onnaman",
-      "start": "2026-12-27T10:23:59+05:30",
-      "end": "2026-12-27T13:12:00+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10081
-        }
-      ]
-    },
-    {
-      "youtube": "zI8sWVDlZMI",
-      "title": "Simhasanam",
-      "start": "2026-12-27T13:12:00+05:30",
-      "end": "2026-12-27T15:40:20+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8900
+          "to": 9511
         }
       ]
     },
     {
       "youtube": "I5eQkEBVoYo",
       "title": "Praja",
-      "start": "2026-12-27T15:40:20+05:30",
-      "end": "2026-12-27T18:37:24+05:30",
+      "start": "2026-12-28T08:22:30+05:30",
+      "end": "2026-12-28T11:19:34+05:30",
       "segments": [
         {
           "from": 0,
@@ -75,34 +39,58 @@
       ]
     },
     {
-      "youtube": "2qKelKBAdlo",
-      "title": "Dubai",
-      "start": "2026-12-27T18:37:24+05:30",
-      "end": "2026-12-27T21:28:18+05:30",
+      "youtube": "Nzuk7ASdjj8",
+      "title": "Irupatham Nootand",
+      "start": "2026-12-28T11:19:34+05:30",
+      "end": "2026-12-28T13:32:51+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10254
+          "to": 7997
         }
       ]
     },
     {
-      "youtube": "LLAPYs7YlQI",
-      "title": "Commissioner",
-      "start": "2026-12-27T21:28:18+05:30",
-      "end": "2026-12-28T24:23:08+05:30",
+      "youtube": "1CElrdKfAns",
+      "title": "Pattalam",
+      "start": "2026-12-28T13:32:51+05:30",
+      "end": "2026-12-28T16:08:17+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10490
+          "to": 9326
+        }
+      ]
+    },
+    {
+      "youtube": "E45xT6pWM2M",
+      "title": "Adhwaytham",
+      "start": "2026-12-28T16:08:17+05:30",
+      "end": "2026-12-28T19:01:11+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10374
+        }
+      ]
+    },
+    {
+      "youtube": "-FPFH5WwMhU",
+      "title": "Aaraam Thampuran",
+      "start": "2026-12-28T19:01:11+05:30",
+      "end": "2026-12-28T21:55:50+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10479
         }
       ]
     },
     {
       "youtube": "sX-mOuh6FY0",
       "title": "Pingami",
-      "start": "2026-12-28T24:23:08+05:30",
-      "end": "2026-12-28T02:41:53+05:30",
+      "start": "2026-12-28T21:55:50+05:30",
+      "end": "2026-12-29T24:14:35+05:30",
       "segments": [
         {
           "from": 0,
@@ -111,14 +99,14 @@
       ]
     },
     {
-      "youtube": "aUgN8AZQoPo",
-      "title": "Ramji Rao Speaking",
-      "start": "2026-12-28T02:41:53+05:30",
-      "end": "2026-12-28T05:02:35+05:30",
+      "youtube": "LLAPYs7YlQI",
+      "title": "Commissioner",
+      "start": "2026-12-29T24:14:35+05:30",
+      "end": "2026-12-29T03:09:25+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8442
+          "to": 10490
         }
       ]
     }
