@@ -1,84 +1,36 @@
 {
   "band": "malayalam-comedy",
-  "generated": "2026-12-28T06:57:47+05:30",
+  "generated": "2026-12-29T09:22:23+05:30",
   "slots": [
     {
-      "youtube": "_bBEvH9bb-4",
-      "title": "Thalayanamanthram",
-      "start": "2026-12-28T03:00:00+05:30",
-      "end": "2026-12-28T05:07:31+05:30",
+      "youtube": "3Wt-6kRCgP0",
+      "title": "Aalibabayum Aararakallanmarum",
+      "start": "2026-12-29T03:00:00+05:30",
+      "end": "2026-12-29T04:57:27+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 7651
+          "to": 7047
         }
       ]
     },
     {
-      "youtube": "HqTOaQh5RnI",
-      "title": "Mannadiar Penninu Chenkotta Checkan",
-      "start": "2026-12-28T05:07:31+05:30",
-      "end": "2026-12-28T07:01:57+05:30",
+      "youtube": "BfQ5mgl0Ojw",
+      "title": "Kudumba Kodathi",
+      "start": "2026-12-29T04:57:27+05:30",
+      "end": "2026-12-29T07:12:17+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 6866
-        }
-      ]
-    },
-    {
-      "youtube": "eSIn0GOQRds",
-      "title": "Aramana Veedum Anjoorekkarum",
-      "start": "2026-12-28T07:01:57+05:30",
-      "end": "2026-12-28T08:55:42+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 6825
-        }
-      ]
-    },
-    {
-      "youtube": "CQKfDo9JOF4",
-      "title": "Vadakkunokkiyantram",
-      "start": "2026-12-28T08:55:42+05:30",
-      "end": "2026-12-28T10:58:39+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 7377
-        }
-      ]
-    },
-    {
-      "youtube": "ibw3-fIrgbY",
-      "title": "Aadu 2",
-      "start": "2026-12-28T10:58:39+05:30",
-      "end": "2026-12-28T13:31:27+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 9168
-        }
-      ]
-    },
-    {
-      "youtube": "ocISEYOb9KY",
-      "title": "Megham",
-      "start": "2026-12-28T13:31:27+05:30",
-      "end": "2026-12-28T15:55:50+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8663
+          "to": 8090
         }
       ]
     },
     {
       "youtube": "blf_KJ-LQCQ",
       "title": "Kunukitta Kozhi",
-      "start": "2026-12-28T15:55:50+05:30",
-      "end": "2026-12-28T18:06:28+05:30",
+      "start": "2026-12-29T07:12:17+05:30",
+      "end": "2026-12-29T09:22:55+05:30",
       "segments": [
         {
           "from": 0,
@@ -87,62 +39,98 @@
       ]
     },
     {
-      "youtube": "TvTCsJhsIHU",
-      "title": "Mazhavilkavadi",
-      "start": "2026-12-28T18:06:28+05:30",
-      "end": "2026-12-28T20:13:07+05:30",
+      "youtube": "ibw3-fIrgbY",
+      "title": "Aadu 2",
+      "start": "2026-12-29T09:22:55+05:30",
+      "end": "2026-12-29T11:55:43+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 7599
+          "to": 9168
         }
       ]
     },
     {
-      "youtube": "sBLATypOxoE",
-      "title": "Body Guard",
-      "start": "2026-12-28T20:13:07+05:30",
-      "end": "2026-12-28T22:20:35+05:30",
+      "youtube": "yjaFvFuQ-QM",
+      "title": "Premam",
+      "start": "2026-12-29T11:55:43+05:30",
+      "end": "2026-12-29T14:31:37+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 7648
+          "to": 9354
         }
       ]
     },
     {
-      "youtube": "7wCxFzs5JsM",
-      "title": "Pavam Pavam Rajakumaran",
-      "start": "2026-12-28T22:20:35+05:30",
-      "end": "2026-12-29T24:20:31+05:30",
+      "youtube": "GtgJJotwcRQ",
+      "title": "Summer in Bethlehem",
+      "start": "2026-12-29T14:31:37+05:30",
+      "end": "2026-12-29T17:06:24+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 7196
+          "to": 9287
         }
       ]
     },
     {
-      "youtube": "jqlKkPdm1AU",
-      "title": "Pattanapravesham (1988)",
-      "start": "2026-12-29T24:20:31+05:30",
-      "end": "2026-12-29T02:40:24+05:30",
+      "youtube": "17OU--IU3XY",
+      "title": "Mattuppetti Machan",
+      "start": "2026-12-29T17:06:24+05:30",
+      "end": "2026-12-29T19:21:13+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8393
+          "to": 8089
         }
       ]
     },
     {
-      "youtube": "tyJ2O3Y6qk0",
-      "title": "Hallo",
-      "start": "2026-12-29T02:40:24+05:30",
-      "end": "2026-12-29T05:05:26+05:30",
+      "youtube": "gF3X54sk0hc",
+      "title": "Kalyanaraman",
+      "start": "2026-12-29T19:21:13+05:30",
+      "end": "2026-12-29T21:33:02+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 8702
+          "to": 7909
+        }
+      ]
+    },
+    {
+      "youtube": "s6P9QNj2_o0",
+      "title": "Kuberan",
+      "start": "2026-12-29T21:33:02+05:30",
+      "end": "2026-12-30T24:04:46+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9104
+        }
+      ]
+    },
+    {
+      "youtube": "KByu58dvUJA",
+      "title": "Chattambinadu",
+      "start": "2026-12-30T24:04:46+05:30",
+      "end": "2026-12-30T02:06:21+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 7295
+        }
+      ]
+    },
+    {
+      "youtube": "GPMnBx9ZkYI",
+      "title": "Meleparambil Aanveedu",
+      "start": "2026-12-30T02:06:21+05:30",
+      "end": "2026-12-30T04:31:43+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8722
         }
       ]
     }
