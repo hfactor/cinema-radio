@@ -1,12 +1,24 @@
 {
   "band": "malayalam-mass",
-  "generated": "2026-12-31T07:19:12+05:30",
+  "generated": "2027-01-01T07:28:40+05:30",
   "slots": [
+    {
+      "youtube": "-FPFH5WwMhU",
+      "title": "Aaraam Thampuran",
+      "start": "2027-01-01T03:00:00+05:30",
+      "end": "2027-01-01T05:54:39+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10479
+        }
+      ]
+    },
     {
       "youtube": "F_og2xNdeoo",
       "title": "Runway",
-      "start": "2026-12-31T03:00:00+05:30",
-      "end": "2026-12-31T05:40:38+05:30",
+      "start": "2027-01-01T05:54:39+05:30",
+      "end": "2027-01-01T08:35:17+05:30",
       "segments": [
         {
           "from": 0,
@@ -15,46 +27,22 @@
       ]
     },
     {
-      "youtube": "AzwfbCCouLE",
-      "title": "Onnaman",
-      "start": "2026-12-31T05:40:38+05:30",
-      "end": "2026-12-31T08:28:39+05:30",
+      "youtube": "zI8sWVDlZMI",
+      "title": "Simhasanam",
+      "start": "2027-01-01T08:35:17+05:30",
+      "end": "2027-01-01T11:03:37+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10081
-        }
-      ]
-    },
-    {
-      "youtube": "aUgN8AZQoPo",
-      "title": "Ramji Rao Speaking",
-      "start": "2026-12-31T08:28:39+05:30",
-      "end": "2026-12-31T10:49:21+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8442
-        }
-      ]
-    },
-    {
-      "youtube": "MZMV8ZoduEM",
-      "title": "Phantom",
-      "start": "2026-12-31T10:49:21+05:30",
-      "end": "2026-12-31T13:15:10+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8749
+          "to": 8900
         }
       ]
     },
     {
       "youtube": "E45xT6pWM2M",
       "title": "Adhwaytham",
-      "start": "2026-12-31T13:15:10+05:30",
-      "end": "2026-12-31T16:08:04+05:30",
+      "start": "2027-01-01T11:03:37+05:30",
+      "end": "2027-01-01T13:56:31+05:30",
       "segments": [
         {
           "from": 0,
@@ -63,10 +51,46 @@
       ]
     },
     {
+      "youtube": "KmRVJ8ZFew0",
+      "title": "Vazhunnor",
+      "start": "2027-01-01T13:56:31+05:30",
+      "end": "2027-01-01T16:31:40+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9309
+        }
+      ]
+    },
+    {
+      "youtube": "dJmHzy4sqn0",
+      "title": "Sthalathe Pradhana Payyans",
+      "start": "2027-01-01T16:31:40+05:30",
+      "end": "2027-01-01T19:00:29+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8929
+        }
+      ]
+    },
+    {
+      "youtube": "sX-mOuh6FY0",
+      "title": "Pingami",
+      "start": "2027-01-01T19:00:29+05:30",
+      "end": "2027-01-01T21:19:14+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8325
+        }
+      ]
+    },
+    {
       "youtube": "WBzhUsblFNA",
       "title": "Lelam",
-      "start": "2026-12-31T16:08:04+05:30",
-      "end": "2026-12-31T19:04:56+05:30",
+      "start": "2027-01-01T21:19:14+05:30",
+      "end": "2027-01-02T24:16:06+05:30",
       "segments": [
         {
           "from": 0,
@@ -75,38 +99,26 @@
       ]
     },
     {
-      "youtube": "9znDKVinNFM",
-      "title": "Pathram",
-      "start": "2026-12-31T19:04:56+05:30",
-      "end": "2026-12-31T22:02:38+05:30",
+      "youtube": "1CElrdKfAns",
+      "title": "Pattalam",
+      "start": "2027-01-02T24:16:06+05:30",
+      "end": "2027-01-02T02:51:32+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 10662
+          "to": 9326
         }
       ]
     },
     {
-      "youtube": "qTAiwIPvYSA",
-      "title": "Iyobinte Pusthakam",
-      "start": "2026-12-31T22:02:38+05:30",
-      "end": "2027-01-01T24:39:16+05:30",
+      "youtube": "H88LQE0vJRw",
+      "title": "Harikrishnans",
+      "start": "2027-01-02T02:51:32+05:30",
+      "end": "2027-01-02T05:25:52+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9398
-        }
-      ]
-    },
-    {
-      "youtube": "I5eQkEBVoYo",
-      "title": "Praja",
-      "start": "2027-01-01T24:39:16+05:30",
-      "end": "2027-01-01T03:36:20+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10624
+          "to": 9260
         }
       ]
     }
