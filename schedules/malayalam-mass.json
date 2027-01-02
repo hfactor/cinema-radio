@@ -1,96 +1,12 @@
 {
   "band": "malayalam-mass",
-  "generated": "2027-01-01T07:28:40+05:30",
+  "generated": "2027-01-02T07:36:09+05:30",
   "slots": [
-    {
-      "youtube": "-FPFH5WwMhU",
-      "title": "Aaraam Thampuran",
-      "start": "2027-01-01T03:00:00+05:30",
-      "end": "2027-01-01T05:54:39+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10479
-        }
-      ]
-    },
-    {
-      "youtube": "F_og2xNdeoo",
-      "title": "Runway",
-      "start": "2027-01-01T05:54:39+05:30",
-      "end": "2027-01-01T08:35:17+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 9638
-        }
-      ]
-    },
-    {
-      "youtube": "zI8sWVDlZMI",
-      "title": "Simhasanam",
-      "start": "2027-01-01T08:35:17+05:30",
-      "end": "2027-01-01T11:03:37+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8900
-        }
-      ]
-    },
-    {
-      "youtube": "E45xT6pWM2M",
-      "title": "Adhwaytham",
-      "start": "2027-01-01T11:03:37+05:30",
-      "end": "2027-01-01T13:56:31+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 10374
-        }
-      ]
-    },
-    {
-      "youtube": "KmRVJ8ZFew0",
-      "title": "Vazhunnor",
-      "start": "2027-01-01T13:56:31+05:30",
-      "end": "2027-01-01T16:31:40+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 9309
-        }
-      ]
-    },
-    {
-      "youtube": "dJmHzy4sqn0",
-      "title": "Sthalathe Pradhana Payyans",
-      "start": "2027-01-01T16:31:40+05:30",
-      "end": "2027-01-01T19:00:29+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8929
-        }
-      ]
-    },
-    {
-      "youtube": "sX-mOuh6FY0",
-      "title": "Pingami",
-      "start": "2027-01-01T19:00:29+05:30",
-      "end": "2027-01-01T21:19:14+05:30",
-      "segments": [
-        {
-          "from": 0,
-          "to": 8325
-        }
-      ]
-    },
     {
       "youtube": "WBzhUsblFNA",
       "title": "Lelam",
-      "start": "2027-01-01T21:19:14+05:30",
-      "end": "2027-01-02T24:16:06+05:30",
+      "start": "2027-01-02T03:00:00+05:30",
+      "end": "2027-01-02T05:56:52+05:30",
       "segments": [
         {
           "from": 0,
@@ -99,10 +15,94 @@
       ]
     },
     {
+      "youtube": "LLAPYs7YlQI",
+      "title": "Commissioner",
+      "start": "2027-01-02T05:56:52+05:30",
+      "end": "2027-01-02T08:51:42+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10490
+        }
+      ]
+    },
+    {
+      "youtube": "BN3adoH7XSY",
+      "title": "Lokanathan IAS",
+      "start": "2027-01-02T08:51:42+05:30",
+      "end": "2027-01-02T10:33:58+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 6136
+        }
+      ]
+    },
+    {
+      "youtube": "9znDKVinNFM",
+      "title": "Pathram",
+      "start": "2027-01-02T10:33:58+05:30",
+      "end": "2027-01-02T13:31:40+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10662
+        }
+      ]
+    },
+    {
+      "youtube": "1sEWgYDJjPw",
+      "title": "Olympian Anthony Adam",
+      "start": "2027-01-02T13:31:40+05:30",
+      "end": "2027-01-02T16:04:42+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 9182
+        }
+      ]
+    },
+    {
+      "youtube": "aUgN8AZQoPo",
+      "title": "Ramji Rao Speaking",
+      "start": "2027-01-02T16:04:42+05:30",
+      "end": "2027-01-02T18:25:24+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 8442
+        }
+      ]
+    },
+    {
+      "youtube": "AzwfbCCouLE",
+      "title": "Onnaman",
+      "start": "2027-01-02T18:25:24+05:30",
+      "end": "2027-01-02T21:13:25+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10081
+        }
+      ]
+    },
+    {
+      "youtube": "I5eQkEBVoYo",
+      "title": "Praja",
+      "start": "2027-01-02T21:13:25+05:30",
+      "end": "2027-01-03T24:10:29+05:30",
+      "segments": [
+        {
+          "from": 0,
+          "to": 10624
+        }
+      ]
+    },
+    {
       "youtube": "1CElrdKfAns",
       "title": "Pattalam",
-      "start": "2027-01-02T24:16:06+05:30",
-      "end": "2027-01-02T02:51:32+05:30",
+      "start": "2027-01-03T24:10:29+05:30",
+      "end": "2027-01-03T02:45:55+05:30",
       "segments": [
         {
           "from": 0,
@@ -111,14 +111,14 @@
       ]
     },
     {
-      "youtube": "H88LQE0vJRw",
-      "title": "Harikrishnans",
-      "start": "2027-01-02T02:51:32+05:30",
-      "end": "2027-01-02T05:25:52+05:30",
+      "youtube": "GWuVEXKM8RY",
+      "title": "Ustaad",
+      "start": "2027-01-03T02:45:55+05:30",
+      "end": "2027-01-03T05:30:48+05:30",
       "segments": [
         {
           "from": 0,
-          "to": 9260
+          "to": 9893
         }
       ]
     }
